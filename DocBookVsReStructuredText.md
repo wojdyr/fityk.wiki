@@ -31,7 +31,7 @@ DocBook is a *heavy-weight* markup language.
 Two representative examples from DocBook docs (from
 [[here|http://oasis-open.org/docbook/documentation/reference/html/menuchoice.html]]
 and
-[[here|http://www.oasis-open.org/docbook/documentation/reference/html/hardware.html]]:
+[[here|http://www.oasis-open.org/docbook/documentation/reference/html/hardware.html]]):
 
 ```xml
 <para>
@@ -91,7 +91,7 @@ The tools you are using may not understand it. This is not a way to go.
 
 ## semantic markup hype
 The ESR's HOWTO calls DocBook a structural markup, as opposed to presentation markup.
-That's like the difference between HTML tags <em> and <i>.
+That's like the difference between HTML tags `<em>` and `<i>`.
 
 In DocBook the tree of elements is explicit
 
