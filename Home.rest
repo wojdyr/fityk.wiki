@@ -54,7 +54,7 @@ not only for fityk users
 =================
 
   * [[why the format of the fityk manual was changed from DocBook to ReST|DocBookVsReStructuredText]]
-  * [wiki:MigrationToGoogleGroups how to move mailing lists from SourceForge to Google Groups]
+  * [[how to move mailing lists from SourceForge to Google Groups|MigrationToGoogleGroups]]
 
 
 .. _manual: http://www.unipress.waw.pl/fityk/docs.html
