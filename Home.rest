@@ -1,15 +1,11 @@
 Fityk Wiki
 ##########
 
-..
-    To edit this wiki, [https://sourceforge.net/account/login.php log in].
-
 The wiki here is complementary to the manual_.
 
 GitHub has an issue tracker, but so far the main "issue tracker" is the TODO_ file + mailing lists for communication (see the `home page`_).
 
-This is the best place for user-contributed articles, HOWTOs, hints or images.
-You are encouraged to contribute.
+This is the best place for user-contributed articles, HOWTOs, hints or images. You are encouraged to contribute.
 
 building, packaging
 ==============
@@ -57,7 +53,7 @@ for developers
 not only for fityk users
 =================
 
-  * [wiki:DocbookVsRest why the format of the fityk manual was changed from DocBook to ReST]
+  * [[why the format of the fityk manual was changed from DocBook to ReST|DocBookVsReStructuredText]]
   * [wiki:MigrationToGoogleGroups how to move mailing lists from SourceForge to Google Groups]
 
 
