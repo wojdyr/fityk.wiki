@@ -28,6 +28,7 @@ $ dig mx googlegroups.com
 I used directly googlegroups SMTP. The server accepted my mails, although I wasn't fully trusted:
 
 > Received-SPF: softfail (google.com: best guess record for domain of transitioning fityk-devel-migration@localdomain does not designate 89.77.210.202 as permitted sender) client-ip=89.77.210.202;
+> 
 > Authentication-Results: gmr-mx.google.com; spf=softfail (google.com: best guess record for domain of transitioning fityk-devel-migration@localdomain does not designate 89.77.210.202 as permitted sender) smtp.mail=fityk-devel-migration@localdomain
 
 Perhaps that's why sending emails was so slow -- about 10 seconds per email.
