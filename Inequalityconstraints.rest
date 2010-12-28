@@ -6,11 +6,11 @@ Peter Gans, *Data Fitting in the Chemical Sciences by the Method of Least Square
 
    The simplest way to deal with these constraints (if it is absolutely unavoidable) is by a change of variable. The following example illustrates this point:
 
-   *q* = *p*:sup:`2` or *q* = e:sup:`p` ensure that *q* >= 0
+   *q* = *p*:sup:`2` or *q* = e\ :sup:`p` ensure that *q* ≥ 0
 
-   *q* = sin *p* ensures that -1 <= *q* <= 1
+   *q* = sin *p* ensures that -1 ≤ *q* ≤ 1
 
-   *q* = *p* + *z*:sup:`2` ensures that *q* >= *p*
+   *q* = *p* + *z*:sup:`2` ensures that *q* ≥ *p*
 
    However, these changes of variable may have a serious disadvantage. If the model is linear in a parameter, it is non-linear in its square root (or logarithm or arcsine). This will cause the refinement to need more iterations and may also create multiple minima. Therefore the change of variable should be used with caution. [...]
 
