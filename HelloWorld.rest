@@ -20,7 +20,7 @@ Using toolbar, you can with a few clicks:
 4. Fit
 
 
-[[/img/fityk-nacl01.png|align=right]]
+[[/img/fityk-nacl01.png|float|align=right]]
 
 Between 1. and 2. you may want to select a data range to be fitted or subtract background from the data. This can also be easily done with mouse clicking.
 The toolbar buttons below switch to special ''modes'' for (dis)activating data and subtracting baseline with spline.
