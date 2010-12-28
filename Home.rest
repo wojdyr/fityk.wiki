@@ -31,8 +31,8 @@ algorithms
 misc
 ====
 
-  * [wiki:architecture Fityk architecture - big picture]
-  * [wiki:Publications the list of publications that mention using fityk]
+  * [[Fityk architecture - big picture|Architecture]]
+  * [[the list of publications that mention using fityk|Publications]]
 
 for developers
 ===========
