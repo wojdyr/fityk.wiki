@@ -1,7 +1,7 @@
 A single peak
 #############
 
-[[http://upload.wikimedia.org/wikipedia/commons/c/c9/DiaAnvCell1.jpg|width=200px|float|align=right)]]
+[[http://upload.wikimedia.org/wikipedia/commons/c/c9/DiaAnvCell1.jpg|width=200px|float|align=right]]
 
 Powder diffraction is a technique used to characterize polycrystalline materials. To see how the structure changes under high pressure, we squeeze the sample under x-ray radiation and see how the diffraction changes. That's high-pressure *in situ* X-ray diffraction.
 
