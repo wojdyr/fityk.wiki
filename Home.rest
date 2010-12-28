@@ -17,11 +17,10 @@ use cases
 
 Here is a place where you can describe (in simple words) problems you are solving with fityk. It will be useful not only for other users, but also for developers. 
 
-  * [wiki:HelloWorld the simplest case - a single peak]
-  * [wiki:LAMMPS plotting x-y data with large number of points (molecular dynamics statistics)]
-  * [wiki:ReadShockley fitting Read-Shockley equation to grain boundary energies]
-  * [wiki:PielaszekSphere XRD, nanopowders and the shape of peaks]
-  * [wiki:UsecaseFittedXaxisRescale Fitted rescaling of the x-values of a data file with]
+  * [[the simplest case - a single peak|HelloWorld]]
+  * [[plotting x-y data with large number of points (molecular dynamics statistics)|LAMMPS]]
+  * [[fitting the Read-Shockley equation to grain boundary energies|ReadShockley]]
+  * [[XRD, nanopowders and the shape of peaks|PielaszekSphere]]
 
 algorithms
 =========
