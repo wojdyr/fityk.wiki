@@ -1,0 +1,181 @@
+The following paper can be cited when referring to Fityk:
+
+Marcin Wojdyr,
+*Fityk: a general-purpose peak fitting program*,
+`Journal of Applied Crystallography, 2010, Volume 43, pages 1126-1128 <http://dx.doi.org/10.1107/S0021889810030499>`_.
+`(reprint) <http://www.unipress.waw.pl/fityk/fityk-JAC-10-reprint.pdf>`_
+
+Since the citing papers can be found using `citation indices <http://en.wikipedia.org/wiki/Citation_index>`_, the list below will not be updated.
+
+Publications which mention *fityk*
+################################
+
+This list is not complete. You are welcome to add here any publications that mention ''fityk''.
+
+2010
+====
+
+* N. Levy, S. A. Burke, K. L. Meaker, M. Panlasigui, A. Zettl, F. Guinea, A. H. Castro Neto, M. F. Crommie,
+  *Strain-Induced Pseudo–Magnetic Fields Greater Than 300 Tesla in Graphene Nanobubbles*,
+  `Science 329, 544 (2010) <http://www.sciencemag.org/cgi/content/short/329/5991/544>`_
+
+  * R. Hoffmann, A. Kriele, H. Obloh, J. Hees, M. Wolfer, W. Smirnov, N. Yang, C.E. Nebel, [http://apl.aip.org/resource/1/applab/v97/i5/p052103_s1 ''Electrochemical hydrogen termination of boron-doped diamond''], Applied Physics Letters, 97, 052103 (2010) 
+
+  * V. Vlček, J. Čížek, J. Drahokoupil, J. Valenta, N. Miyajima, R. Skála, ''Defects in CaF2 caused by long-time irradiation and their response to annealing.'', Philosophical Magazine, 90, 2749-2769 (2010)
+
+  * A. Yu. Ivanov, ''Conformations of ribonucleoside uridine in the low temperature Ar matrices'', Low Temp. Phys. 36, 458 (2010)
+
+  * Sh.E. Haghighi, K. Janghorban, S. Izadi, ''Structural evolution of Fe-50 at.% Al powders during mechanical alloying and subsequent annealing processes'', Journal of Alloys and Compounds, 495 (1) 260-264 (2010)
+
+  * K. Lertjiamratn, P. Praserthdam, M. Arai, J. Panpranot, ''Modification of acid properties and catalytic properties of AlPO4 by hydrothermal pretreatment for methanol dehydration to dimethyl ether'', Applied Catalysis A, General, 378 (1), 119-123 (2010)
+
+  * E. Bittarello, F.R. Massaro, D. Aquilano, ''The epitaxial role of silica groups in promoting the formation of silica/carbonate biomorphs: A first hypothesis'', Journal of Crystal Growth, 312, 402-412 (2010)
+
+== 2009 ==
+  * L. V. Spivak, A. V. Shelyakov, ''Anomalous thermal effects in crystallization of hydrogenated amorphous alloys of the TiNi-TiCu system'', Technical Physics Letters, 35, 1137-1139 (2009)
+
+  * Ch. Weikusat, R. Miletich, U.A. Glasmacher, Ch. Trautmann, R. Neumann, ''Heavy-ion irradiation on crystallographically oriented cordierite and the conversion of molecular CO2 to CO: a Raman spectroscopic study'', Physics and Chemistry of Minerals, 
+
+  * A. Hendaoui, D. Vrel, A. Amara, N. Fagnon, P. Langlois, M. Guérioune, ''One-step synthesis and densification of Ti-Al-C-based cermets by ETEPC'', International Journal of Self-Propagating High-Temperature Synthesis, 18, 263-266 (2009)
+
+  * A. Hendaoui, D. Vrel, A. Amara, P. Langlois, M. Guérioune, ''A novel method for synthesis of low-cost Ti-Al-C-based cermets'', International Journal of Self-Propagating High-Temperature Synthesis, 18, 267-272 (2009)
+
+  * K.A. Razak, A. Asadov, W. Gao, ''Phase content and dielectrical properties of sintered BaSrTiO ceramics prepared by a high temperature hydrothermal technique'', Ceramics International, 35 (7), 2781-2787 (2009)
+
+  * A.M. Beale, S.D.M. Jacques, E. Sacaliuc-Parvalescu, M.G. O'Brien, P. Barnes, B.M. Weckhuysen, ''An iron molybdate catalyst for methanol to formaldehyde conversion prepared by a hydrothermal method and its characterization'', Applied Catalysis A, General, 363 (1), 143-152 (2009)
+
+  * P.N. Simoes, J.F.J. Coelho, P.M.F.O. Goncalves, M.H. Gil, ''Comparative non-isothermal kinetic analysis of thermal degradation of poly(vinyl chloride) prepared by living and conventional free radical polymerization methods'', European Polymer Journal, 45 (7), 1949-1959 (2009)
+
+  * S. Kaewgun, C.A. Nolph, B.I. Lee, L.Q. Wang, ''Influence of hydroxyl contents on photocatalytic activities of polymorphic titania nanoparticles'', Materials Chemistry & Physics, 114 (1), 439-445 (2009)
+
+  * A.C. Small, J.H. Johnston, ''Novel hybrid materials of magnetic nanoparticles and cellulose fibers'', Journal of Colloid And Interface Science, 331 (1), 122-126, (2009)
+
+  * W. Khaodee, N. Tangchupong, B. Jongsomjit, P. Praserthdam, S. Assabumrungrat, ''A study on isosynthesis via CO hydrogenation over ZrO2-CeO2 mixed oxide catalysts'', Catalysis Communications, 10 (5), 494-501 (2009)
+
+  * M. Stankovic, M. Gabrovska, J. Krstic, ''et al''., ''Effect of silver modification on structure and catalytic performance of Ni-Mg/diatomite catalysts for edible oil hydrogenation'', Journal of Molecular Catalysis. A, Chemical, 297 (1), 54-62 (2009)
+
+  * B. Gao, S. Kassi, A. Campargue, ''Empirical low energy values for methane transitions in the 5852-6181cm-1 region by absorption spectroscopy at 81K'', Journal of Molecular Spectroscopy, 253 (1), 55-63 (2009)
+
+  * E. Glimsdal, I. Dragland, M. Carlsson, B. Eliasson, T.B. Melø and M. Lindgren, ''Triplet Excited States of Some Thiophene and Triazole Substituted Platinum(II) Acetylide Chromophores'', J. Phys. Chem. A, 113 (14), 3311-3320 (2009)
+
+  * R. Sellin, C. Grolleau, S. Arrii-Clacens, S. Pronier, J.-M. Clacens, C. Coutanceau, J.-M. Leger, ''Effects of Temperature and Atmosphere on Carbon-Supported Platinum Fuel Cell Catalysts'', J. Phys. Chem. C, 113 (52), 21735-21744 (2009)
+
+  * L. Mazzocchetti, M. Scandola, Z. Jiang, ''Enzymatic Synthesis and Structural and Thermal Properties of Poly(ω-pentadecalactone-co-butylene-co-succinate)'', Macromolecules, 42 (20), 7811-7819 (2009)
+
+  * H.D. Yoo, J.H. Jang, B.H. Ka, C.K. Rhee, S.M. Oh, ''[http://dx.doi.org/10.1021/la900290b Impedance Analysis for Hydrogen Adsorption Pseudocapacitance and Electrochemically Active Surface Area of Pt Electrode]'', Langmuir, 25 (19), 11947-11954 (2009)
+ 
+  * C. Adelhelm, M. Balden, M. Rinke, M. Stueber, ''[http://link.aip.org/link/japiau/v105/i3/p033522/s1 Influence of doping (Ti, V, Zr, W) and annealing on the sp2 carbon structure of amorphous carbon films]'', J. Appl. Phys. 105, 033522 (2009)
+
+  * S. Rossano, L. Jean-Soro, B. Boizot, F. Farges, E. Van Hullebusch, J. Labanowski, L. Gouzin, R. Combes, J. Linares, J.C. Swarbrick, M. Harfouche, ''Oxidation state variation under β-irradiation in an iron-bearing soda lime glass system'', Journal of Physics: Conference Series, 190, art. no. 012194 (2009)
+
+  * D.S. Wragg, R.E. Johnsen, M. Balasundaram, P. Norby, H. Fjellvåg, A. Grønvold, T. Fuglerud, J. Hafizovic, O.B. Vistad, D. Akporiaye, ''SAPO-34 methanol-to-olefin catalysts under working conditions: A combined in situ powder X-ray diffraction, mass spectrometry and Raman study'', Journal of Catalysis, 268, 290-296 (2009)
+
+  * D.S. Wragg, P.J. Byrne, G. Giriat, B. Le Ouay, R. Gyepes, A. Harrison, A.G. Whittaker, R.E. Morris, ''In Situ comparison of ionothermal kinetics under microwave and conventional heating'', J. Phys. Chem. C, 113 (48), 20553-20558 (2009)
+
+  * M.M. Rahman Khan, S. Cagliero, A. Agostino, M. Beagum, C. Plapcianu, M. Truccato, ''Control of the oxygen doping in Bi-2212 whiskers by means of their synthesis process'', Superconductor Science and Technology, 22 (8), art. no. 085011 (2009)
+
+  * K.W. Lee, C.E. Lee, ''Structural modification in proton-irradiated highly-oriented pyrolytic graphite'', Journal of the Korean Physical Society, 54, 2468-2471 (2009)
+
+  * R.M. Rich, S. Stelmakh, J. Patyk, M. Wieligor, T.W. Zerda, Q. Guo, ''Bulk modulus of silicon carbide nanowires and nanosize grains'', Journal of Materials Science, 44 (11) 3010 (2009)
+
+  * M.G. O'Brien, A.M. Beale, S.D.M. Jacques,  T. Buslaps,  V. Honkimaki, B.M. Weckhuysen, ''On the active oxygen in bulk MoO3 during the anaerobic dehydrogenation of methanol'', Journal of Physical Chemistry C, 113 (12) 4890 (2009)
+
+  * M. Rovezzi, F. D’Acapito, A. Navarro-Quezada, B. Faina, T. Li, A. Bonanni, F. Filippone, A.A. Bonapasta, T. Dietl, ''[http://link.aps.org/doi/10.1103/PhysRevB.79.195209 Local structure of (Ga,Fe)N and (Ga,Fe)N:Si investigated by x-ray absorption fine structure spectroscopy]'', Phys. Rev. B 79, 195209 (2009)
+
+  * F. Hubert, L. Caner, A. Meunier, B. Lanson, ''Advances in characterization of soil clay mineralogy using X-ray diffraction: from decomposition to profile fitting'', Eur J Soil Sci, 60 (2009) 1093
+
+  * A. Kovács and A.Yu. Ivanov, ''Vibrational Analysis of α-d-Glucose Trapped in Ar Matrix'', J. Phys. Chem. B, 2009, 113 (7), 2151-2159
+
+  * F.C. Spieckermann, H.R. Wilhem, E. Schafler, E.C. Alfantis, M.J. Zehetbauer, ''Determination of Critical Strains in Isotactic Polypropylene by Cyclic Loading-Unloading'', J. Eng. Mater. Technol. 131, 011109 (2009)
+
+== 2008 ==
+
+  * K.A.Razak, A. Asadov, J. Yoo, et al, ''Structural and dielectric properties of barium strontium titanate produced by high temperature hydrothermal method'', Journal of Alloys and Compounds 449 (2008) 19-23
+
+  * A. Hendaoui, D. Vrel, A. Amara, A. Benaldjia and P. Langlois, ''Ti-Al-C MAX phases by aluminothermic reduction process'', International Journal of Self-Propagating High-Temperature Synthesis, 17, 125-128 (2008)
+
+  * A. Hendaoui, M. Andasmas, A. Amara, A. Benaldjia, P. Langlois, D. Vrel, ''SHS of high-purity MAX compounds in the Ti-Al-C system'', International Journal of Self-Propagating High-Temperature Synthesis, 17, 129-135 (2008)
+
+  * K. Gavrichev, A. Bolshakov, D. Kondakov, A. Khoroshilov, S. Denisov, ''Thermal transformations of lead oxides'', Journal of Thermal Analysis and Calorimetry 92, 857-863 (2008)
+
+  * O. Mekasuwandumrong, N. Wongwaranon, J. Panpranot, P. Praserthdam, ''Effect of Ni-modified α-Al2O3 prepared by sol–gel and solvothermal methods on the characteristics and catalytic properties of Pd/α-Al2O3 catalysts'', Materials Chemistry & Physics, 111 (2), 431-437 (2008)
+
+  * A. Tanksale, J.N. Beltramini, J.A. Dumesic, G.Q. Lu, ''Effect of Pt and Pd promoter on Ni supported catalysts-A TPR/TPO/TPD and microcalorimetry study'', Journal of Catalysis, 258 (2), 366-377 (2008)
+
+  * C. Mercer, D. Hovis, A.H. Heuer, T. Tomimatsu, Y. Kagawa, A.G. Evans, ''Influence of thermal cycle on surface evolution and oxide formation in a superalloy system with a NiCoCrAlY bond coat'', Surface & Coatings Technology, 202 (20), 4915-4921 (2008)
+
+  * E.S. Friedman, A.J. Brody, M.L. Young, J.D. Almer, C.U. Segre, S.M. Mini, ''Synchrotron radiation-based x-ray analysis of bronze artifacts from an Iron Age site in the Judean Hills'', Journal of Archaeological Science, 35 (7), 1951-1960 (2008)
+
+  * C. Weikusat, U.A. Glasmacher,  R. Miletich, R. Neumann, C. Trautmann, ''Raman spectroscopy of heavy ion induced damage in cordierite'', Nuclear Inst. and Methods in Physics Research B, 266 (12), 2990-2993 (2008)
+
+  * I.S. Gunes, F. Cao, S.C. Jana, ''Evaluation of nanoparticulate fillers for development of shape memory polyurethane nanocomposites'', Polymer, 49 (9), 2223-2234 (2008)
+	
+  * J. Zhang, R. Ohnishi, Y. Kamiya, T. Okuhara, ''Improved catalytic activity using water for isomerization of linear butene to isobutene over heteropolyacid catalysts'', Journal of Catalysis, 254 (2), 263-271 (2008)
+
+  * W. Khaodee, B. Jongsomjit, P. Praserthdam, S. Goto, S. Assabumrungrat, ''Impact of temperature ramping rate during calcination on characteristics of nano-ZrO2 and its catalytic activity for isosynthesis'', Journal of Molecular Catalysis. A, Chemical, 280 (1), 35-42 (2008)
+
+  * Y. Zhao, N.A. Rice, N. Zhou, I. Mahmud, ''Selective dispersion of single-walled carbon nanotubes with phenylene based π-conjugated polymers'' ECS Transactions, 13 (14) 31-40 (2008).
+
+  * L. Pastero, D. Aquilano, ''CaCO3 (Calcite)/Li2CO3 (zabuyelite) anomalous mixed crystals. Sector zoning and growth mechanisms'' Cryst. Growth Des., 2008, 8 (9), 3451
+
+  *  V. Ciupina,  A. Dumbrava,  I. Morjan,  G. Prodan, M. Prodan, F. Dumitrache, E. Vasile, ''ZnO nanoparticles obtained by hydrothermal method at low temperature'', Proceedings of SPIE - The International Society for Optical Engineering, 7039, art. no. 703911 (2008)
+
+  * A.N. Ermakov, B.S. Ishkhanov, I.M. Kapitonov, K.K. Htun, I.V. Makarenko, V.N. Orlin, V.I. Shvedunov, ''Multineutron photodisintegration of the 197Au nucleus behind the giant dipole resonance'', Physics of Atomic Nuclei, 71 (3) 397-404 (2008)
+
+  * D. Höche, H. Schikora, H. Zutz, R. Queitsch, A. Emmel and P. Schaaf, ''Microstructure of TiN coatings synthesized by direct pulsed Nd:YAG laser nitriding of titanium: Development of grain size, microstrain, and grain orientation'', Appl Phys Mater Sci Process 91 (2008) 305
+
+== 2007 ==
+
+  * P.H.S. Picciani, F.G. Souza, N.M. Comerlato, B.G. Soares, ''A novel material based on polyaniline doped with [Cs][In(dmit)2], (cesium) [bis(1,3-dithiole-2-thione-4,5-dithiolato)indium (III)]'', Synthetic Metals, 157 (24), 1074-1079 (2007) 
+
+  * J.A. Greathouse and R.T. Cygan, R.W. Bradshaw, E.H. Majzoub, and B.A. Simmons, ''Computational and Spectroscopic Studies of Dichlorofluoroethane Hydrate Structure and Stability'', J. Phys. Chem. C, 111 (45), 16787-16795 (2007)
+
+  * E. Gjersing, S. Chinn, J.R. Giuliani, J. Herberg, R.S. Maxwell, E. Eastwood, D. Bowen, T. Stephens, ''Investigation of Network Heterogeneities in Filled, Trimodal, Highly Functional PDMS Networks by 1H Multiple Quantum NMR'', Macromolecules, 2007, 40 (14), pp 4953–4962
+
+  * G.H. Grathof, J. Baham, H.R. Easterly, P. Gassman, R.C. Hugo, ''Mixed Valent Fe-films (Schwimmeisen) on the Surface of Reduced Ephemeral Pools'', Clays and Clay Minerals 55(6), 635-643 (2007).
+
+  * M. Karakaplan ''Fitting Lorentzian peaks with evolutionary genetic algorithm based on stochastic search procedure'', Analytica Chimica Acta 587 (2007) 235-239
+
+  * F.G.de Souza, M. Almeida, B.G. Soares, et al. ''Preparation of a semi-conductive thermoplastic elastomer vulcanizate based on EVA and NBR blends with polyaniline'', Polymer Testing 26 (2007) 692-697
+
+  * Huidong Li, Wan Y. Shih, Wei-Heng Shih, ''Effect of Antimony Concentration on the Crystalline Structure, Dielectric, and Piezoelectric Properties of (Na0.5K0.5)0.945Li0.055Nb1-xSbxO3 Solid Solutions'', Journal of the American Ceramic Society 90 (10), 3070 (2007).
+
+  * T.P. Ikonen, H. Li, J. Psencik, et. al, ''X-Ray Scattering and Electron Cryomicroscopy Study on the Effect of Carotenoid Biosynthesis to the Structure of Chlorobium tepidum Chlorosomes'', Biophysical Journal 93, 620-628 (2007).
+
+  * S.D. Wettig, I. Badea, M. Donkuru, et. al, ''Structural and transfection properties of amine-substituted gemini surfactant-based nanoparticles'', J Gene Med 9, 649-658 (2007).
+
+  * P. Bianucci, C. R. Fietz, J. W. Robertson, et. al, ''Whispering gallery mode microresonators as polarization converters'', Opt. Lett. 32, 2224-2226 (2007).
+
+  * Ildiko Badea, Shawn Wettig, Ronald Verrall, Marianna Foldvari, ''Topical non-invasive gene delivery using gemini nanoparticles in interferon-c-deficient mice'', European Journal of Pharmaceutics and Biopharmaceutics 65 (2007) 414-422.
+
+  * Takako Mochida, Ryuichiro Ohnishi, Naoto Horita, et. al, H''ydration of alpha-pinene over hydrophobic zeolites in 1,4-dioxane-water and in water'', Microporous and Mesoporous Materials 101 (2007) 176-183.
+
+  * K.A. Razak, A. Asadov, W. Gao, ''Properties of BST ceramics prepared by high temperature hydrothermal process'', Ceramics International 33 (2007) 1495-1502.
+
+  * L. Popescu, C. Baumer, A. M. van den Berg, et. al, ''[http://link.aps.org/doi/10.1103/PhysRevC.75.054312 Low-lying GT+ strength in 64Co studied via the 64Ni (d,2He)64 Co reaction]'', Phys. Rev. C 75, 054312 (2007).
+
+  * M. J. Richardson and J. H. Johnston, ''Sorption and binding of nanocrystalline gold by Merino wool fibres - An XPS study'', J Colloid Interface Sci., 310, 2, 2007, 425-430. 
+
+== 2006 ==
+
+  * W. Gulbinski, T. Suszko, ''Thin films of Mo2N/Ag nanocomposite - the structure, mechanical and tribological properties'', Surface & Coatings Technology, 201 (2006) 1469-1476
+
+  * S. A. De Pascali, D. Migoni, P. Papadia, A. Muscella, S. Marsigliante, A. Ciccarese, F. P. Fanizzi, ''New water-soluble platinum(II) phenanthroline complexes tested as cisplatin analogues: first-time comparison of cytotoxic activity between analogous four- and five-coordinate species'', Dalton Trans., 2006, DOI: 10.1039/b610945d
+
+  * T. Sugii, R. Ohnishi, J. Zhang, A. Miyaji, Y. Kamiya, T. Okuhara, ''Acidity-attenuated heteropolyacid catalysts: Acidity measurement using benzonitrile-TPD and catalytic performance in the skeletal isomerization of n-heptane'', Catalysis Today 116 (2006) 179-183 
+
+== 2005 ==
+
+  * E. H. Majzoub, K. F. !McCarty, V. Ozoli, ''[http://link.aps.org/doi/10.1103/PhysRevB.71.024118 Lattice dynamics of NaAlH4 from high-temperature single-crystal Raman scattering and ab initio calculations: Evidence of highly stable AlH4- anions]'', Phys. Rev. B 71, 024118 (2005)
+
+  * R. S. Peterson, P. A. Baker, S. A. Catledge, Y. K. Vohra, S. T. Weir, ''[http://link.aip.org/link/JAPIAU/v97/i7/p073504/s1 Optical defect centers and surface morphology of isotopically enriched diamond layers in designer diamond anvils]'', J. Appl. Phys. 97, 073504 (2005),
+
+  * S. Quan, N. Zhang, S. French and C. L. Squires, ''Transcriptional Polarity in rRNA Operons of Escherichia coli nusA and nusB Mutant Strains'', Journal of Bacteriology (2005) p. 1632-1638, Vol. 187, No. 5
+
+  * M. Staak, E. W. Gash, D. S. Venables, A. A. Ruth, ''The rotationally-resolved absorption spectrum of formaldehyde from 6547 to 6804 cm-1'', Journal of Molecular Spectroscopy 229 (2005) 115-121
+
+  * V. H. S. Utuni, A. V. C. Andrade, H. P. S. Correa and C. O. Paiva-Santos, ''Kcristal: Linux `live-CD' for powder crystallography'', J. Appl. Cryst. (2005) 38, 706-707
+
+  * S. Edwards-Parton, N. Titchener-Hooker, N. Thornhill, D. Bracewell, J. Lidell, ''Use of Multivariate Statistical Analysis in the Modelling of Chromatographic Processes'', IChemE 7th World Congress of Chemical Engineering, Glasgow, July 10-14 2005
+
+ 	  	 
