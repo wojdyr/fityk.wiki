@@ -3,7 +3,7 @@ Fityk architecture
 
 *only scientific dependencies are included*
 
-[[/img/structure.png]]
+[[/img/architecture.png]]
 
 * The tool for powder patterns is not separated from the rest of the program like typical plug-ins. It could be separated, but it's not the highest priority.
 * bindings are generated using SWIG.
