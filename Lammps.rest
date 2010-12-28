@@ -18,9 +18,7 @@ All the columns can be read from the command line::
 
 or from GUI, using ``Data > Load File`` dialog.
 
-[[/img/lammps2.png]]
+.. image::  /img/lammps2.png
 
-[[/img/lammps3.png]]
+.. image::  /img/lammps3.png
 
-
- 	  	 
