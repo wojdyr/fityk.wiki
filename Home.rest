@@ -7,17 +7,10 @@ GitHub has an issue tracker, but so far the main "issue tracker" is the TODO_ fi
 
 This is the best place for user-contributed articles, HOWTOs, hints or images. You are encouraged to contribute.
 
-building, packaging
-==============
-
- * first see the INSTALL_ file
- * [wiki:MacOSX Mac OS X issues]
- * [wiki:VisualStudio compilation in MS Visual Studio]
-
 tutorials and screenshots
 ==================
 
- * [wiki:Tutorial-Basics Basic GUI usage]
+ * [[Basic GUI usage|TutorialBasics]]
 
 use cases
 ========
@@ -33,13 +26,13 @@ Here is a place where you can describe (in simple words) problems you are solvin
 algorithms
 =========
 
- * [wiki:InequalityConstraints inequality constraints (or how to make a parameter always stay positive?)]
+ * [[inequality constraints|InequalityConstraints]] (how to make a parameter always stay positive?)
 
 misc
 ====
 
-  * [wiki:architecture Fityk architecture - big picture]
-  * [wiki:Publications the list of publications that mention using fityk]
+  * [[Fityk architecture - big picture|Architecture]]
+  * [[the list of publications that mention using fityk|Publications]]
 
 for developers
 ===========
