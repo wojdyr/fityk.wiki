@@ -20,5 +20,5 @@ or from GUI, using ``Data > Load File`` dialog.
 
 .. image::  /img/lammps2.png
 
-.. image::  /img/lammps3.png
+.. image::  img/lammps3.png
 
