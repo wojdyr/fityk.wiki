@@ -1,0 +1,156 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+  
+  
+
+  
+
+
+  
+
+  <head>
+    <title>
+      Attachment – fityk
+    </title>
+        <link rel="search" href="/apps/trac/fityk/search" />
+        <link rel="help" href="/apps/trac/fityk/wiki/TracGuide" />
+        <link rel="alternate" href="/apps/trac/fityk/raw-attachment/wiki/LAMMPS/lammps2.png" type="image/png; charset=utf-8" title="Original Format" />
+        <link rel="up" href="/apps/trac/fityk/wiki/LAMMPS" title="LAMMPS" />
+        <link rel="start" href="/apps/trac/fityk/wiki" />
+        <link rel="stylesheet" href="/apps/trac/fityk/chrome/common/css/trac.css" type="text/css" /><link rel="stylesheet" href="/apps/trac/fityk/chrome/common/css/code.css" type="text/css" />
+        <link rel="shortcut icon" href="/apps/trac/fityk/chrome/common/trac.ico" type="image/x-icon" />
+        <link rel="icon" href="/apps/trac/fityk/chrome/common/trac.ico" type="image/x-icon" />
+      <link type="application/opensearchdescription+xml" rel="search" href="/apps/trac/fityk/search/opensearch" title="Search fityk" />
+    <script type="text/javascript" src="/apps/trac/fityk/chrome/common/js/jquery.js"></script><script type="text/javascript" src="/apps/trac/fityk/chrome/common/js/trac.js"></script><script type="text/javascript" src="/apps/trac/fityk/chrome/common/js/search.js"></script>
+    <!--[if lt IE 7]>
+    <script type="text/javascript" src="/apps/trac/fityk/chrome/common/js/ie_pre7_hacks.js"></script>
+    <![endif]-->
+  <link type="text/css" href="/apps/trac/fityk/chrome/site/ha-css/default2.css" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="http://static.sourceforge.net/css/develop/hosted.php?secure=0&amp;1292330708" media="all" />
+
+    <!-- BEGIN: AdSolution-Tag 4.2: Global-Code [PLACE IN HTML-HEAD-AREA!] -->
+    <!-- DoubleClick Random Number -->
+    <script language="JavaScript" type="text/javascript">
+      dfp_ord=Math.random()*10000000000000000;
+      dfp_tile = 1;
+    </script>
+	
+    <!-- End DoubleClick Random Number -->
+    <!-- END: AdSolution-Tag 4.2: Global-Code -->
+
+</head>
+  <body>
+
+<script type="text/javascript">
+  var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+  document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+
+<script type="text/javascript">
+  var pageTracker = _gat._getTracker("UA-32013-36");
+</script>
+<div id="sf_header">
+    <a href="http://sourceforge.net" id="sf_logo"><strong>SourceForge</strong></a>
+    <p id="hl">
+        <a href="/projects/fityk" title="Project summary page hosted on SourceForge.net">Visit project fityk</a> 
+        <a href="/account/registration/" title="Get a SourceForge.net account">Register</a> <a href="https://sourceforge.net/account/login.php" title="Log in">Log&nbsp;In</a>
+    </p>
+    <div id="fad1">
+       <script type="text/javascript">
+       //<![CDATA[
+        document.write('<script src="http://ad.doubleclick.net/adj/ostg.sourceforge/cons_hosted_apps_p11_spons;pg=default;dcopt=ist;tile='+dfp_tile+';tpc=project;tpc=fityk;ord='+dfp_ord+'?" type="text/javascript"><\/script>');
+         dfp_tile++;
+        //]]>
+        </script>
+    </div>
+</div>
+    
+
+	<div id="doc3" class="yui-t6">
+		<div id="bd">
+			<a name="content"></a>
+<!-- End Header -->
+    <div id="banner">
+      <div id="header">
+        <a id="logo" href="http://www.unipress.waw.pl/fityk/"><img src="http://www.unipress.waw.pl/fityk/_static/fityk-banner.png" alt="fityk" height="62" width="399" /></a>
+      </div>
+      <form id="search" action="/apps/trac/fityk/search" method="get">
+        <div>
+          <label for="proj-search">Search:</label>
+          <input type="text" id="proj-search" name="q" size="18" value="" />
+          <input type="submit" value="Search" />
+        </div>
+      </form>
+      <div id="metanav" class="nav">
+    <ul>
+      <li class="first"><a href="/apps/trac/fityk/prefs">Preferences</a></li><li><a href="/apps/trac/fityk/wiki/TracGuide">Help/Guide</a></li><li class="last"><a href="/apps/trac/fityk/about">About Trac</a></li>
+    </ul>
+  </div>
+    </div>
+    <div id="mainnav" class="nav">
+    <ul>
+      <li class="first active"><a href="/apps/trac/fityk/wiki">Wiki</a></li><li><a href="/apps/trac/fityk/timeline">Timeline</a></li><li><a href="/apps/trac/fityk/browser">Browse Source</a></li><li><a href="/apps/trac/fityk/report">View Tickets</a></li><li class="last"><a href="/apps/trac/fityk/search">Search</a></li>
+    </ul>
+  </div>
+    <div id="main">
+      <div id="ctxtnav" class="nav">
+        <h2>Context Navigation</h2>
+          <ul>
+            <li class="first last"><a href="/apps/trac/fityk/wiki/LAMMPS">Back to LAMMPS</a></li>
+          </ul>
+        <hr />
+      </div>
+    <div id="content" class="attachment">
+        <h1><a href="/apps/trac/fityk/wiki/LAMMPS">LAMMPS</a>: lammps2.png</h1>
+        <table id="info" summary="Description">
+          <tbody>
+            <tr>
+              <th scope="col">
+                File lammps2.png, <span title="56349 bytes">55.0 KB</span>
+                (added by wojdyr,  <a class="timeline" href="/apps/trac/fityk/timeline?from=2010-03-28T14%3A43%3A47Z%2B0000&amp;precision=second" title="2010-03-28T14:43:47Z+0000 in Timeline">9 months</a> ago)
+              </th>
+            </tr>
+            <tr>
+              <td class="message searchable">
+                
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div id="preview" class="searchable">
+    <div class="image-file"><img src="/apps/trac/fityk/raw-attachment/wiki/LAMMPS/lammps2.png" alt="lammps2.png" /></div>
+        </div>
+    </div>
+    <div id="altlinks">
+      <h3>Download in other formats:</h3>
+      <ul>
+        <li class="last first">
+          <a rel="nofollow" href="/apps/trac/fityk/raw-attachment/wiki/LAMMPS/lammps2.png">Original Format</a>
+        </li>
+      </ul>
+    </div>
+    </div>
+    <div id="footer" lang="en" xml:lang="en"><hr />
+      <a id="tracpowered" href="http://trac.edgewall.org/"><img src="/apps/trac/fityk/chrome/common/trac_logo_mini.png" height="30" width="107" alt="Trac Powered" /></a>
+      <p class="left">
+        Powered by <a href="/apps/trac/fityk/about"><strong>Trac 0.11.2.1</strong></a><br />
+        By <a href="http://www.edgewall.org/">Edgewall Software</a>.
+      </p>
+      <p class="right"></p>
+    </div>
+<!-- Footer -->
+		</div>
+        </div>
+<!-- End Footer -->
+
+    
+<p class="copyright">&copy; 2010 <a title="Network which provides and promotes Open Source software downloads, development, discussion and news." href="http://geek.net">Geeknet, Inc.</a> &nbsp; <a href="http://p.sf.net/sourceforge/terms">Terms of Use</a> - <a href="http://p.sf.net/sourceforge/privacy">Privacy Policy</a></p>
+    
+    <script type="text/javascript">
+	pageTracker._trackPageview();
+    </script>
+</body>
+</html>
+
+ 	  	 
