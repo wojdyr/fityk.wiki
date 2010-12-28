@@ -1,4 +1,4 @@
-Complicated peak formula
+Complicated formula
 ########################
 
 Quoting [1]:
