@@ -6,11 +6,11 @@ Peter Gans, *Data Fitting in the Chemical Sciences by the Method of Least Square
 
    The simplest way to deal with these constraints (if it is absolutely unavoidable) is by a change of variable. The following example illustrates this point:
 
-      *q* = *p*^2^ or *q* = e^*p*^ ensure that *q* >= 0
+   *q* = *p*:sup:`2` or *q* = e:sup:`p` ensure that *q* >= 0
 
-      *q* = sin *p* ensures that -1 <= *q* <= 1
+   *q* = sin *p* ensures that -1 <= *q* <= 1
 
-      *q* = *p* + *z*^2^ ensures that *q* >= *p*
+   *q* = *p* + *z*:sup:`2` ensures that *q* >= *p*
 
    However, these changes of variable may have a serious disadvantage. If the model is linear in a parameter, it is non-linear in its square root (or logarithm or arcsine). This will cause the refinement to need more iterations and may also create multiple minima. Therefore the change of variable should be used with caution. [...]
 
@@ -22,14 +22,11 @@ Fityk does not have a dedicated support for inequality constraints (yet).
 
 A change of variable, described above, can be done either by manually setting the parameters, e.g.::
 
-$sqrt_h = ~10
-%func.height = $sqrt_h^2
+   $sqrt_h = ~10
+   %func.height = $sqrt_h^2
 
 or by defining a new function type, e.g.::
 
-define LorentzianPositive(sqrt_height=sqrt(height), center, hwhm) = Lorentzian(sqrt_height^2, center, hwhm)
-
+   define LorentzianPositive(sqrt_height=sqrt(height), center, hwhm) = Lorentzian(sqrt_height^2, center, hwhm)
 
 Such a new function will appear in the function list in the GUI and can be used like built-in functions.
-
- 	  	 
