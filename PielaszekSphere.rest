@@ -6,13 +6,25 @@ Quoting [1]:
 
   .. image:: img/pielaszek-sphere.png
 
-  where *q* is the scattering vector, <*R*> is the average grain size (in image analysis denoted by *E*(*d*)) and *σ* is the standard deviation (indicated also as SD(*d*)) of the grain size. The above expression assumes that grain sizes obey a Gamma distribution[...] that is a good approximation of the log-normal distribution in practical applications. 
+  where *q* is the scattering vector, <*R*> is the average grain size (in image
+  analysis denoted by *E*(*d*)) and *σ* is the standard deviation (indicated
+  also as SD(*d*)) of the grain size. The above expression assumes that grain
+  sizes obey a Gamma distribution[...] that is a good approximation of the
+  log-normal distribution in practical applications.
   [...]
-  Having a peak profile in analytical form, one is able to fit the curve given by expression (1) to an experimental diffraction peak and readily obtain <*R*> and *σ* as refined fit parameters.
+  Having a peak profile in analytical form, one is able to fit the curve given
+  by expression (1) to an experimental diffraction peak and readily obtain
+  <*R*> and *σ* as refined fit parameters.
 
-The formula above assumes that grains are spherical, the size distribution is a gamma distribution (which is similar to log-normal; AFAIK it's not possible to derive an analytical formula of peak shape assuming the log-normal distribution), and there is no strain.
+The formula above assumes that grains are spherical, the size distribution is a
+gamma distribution (which is similar to log-normal; AFAIK it's not possible to
+derive an analytical formula of peak shape assuming the log-normal
+distribution), and there is no strain.
 
-We can easily play with this formula in Fityk. First, note that the formula is multiplied by the constant factor 1/sqrt(2*pi). Let's replace it with variable *h*. We also need to allow fitting of the center of the peak, which can be done by substituting *q*: ``q = x-center``. 
+We can easily play with this formula in Fityk. First, note that the formula is
+multiplied by the constant factor 1/sqrt(2*pi). Let's replace it with variable
+*h*. We also need to allow fitting of the center of the peak, which can be done
+by substituting *q*: ``q = x-center``.
 
 Now we can define the formula in Fityk::
 
@@ -26,20 +38,24 @@ Now we can define the formula in Fityk::
 
 This command must be in a single line.
 
-Note that the value for *q*\ =0 can be calculated only in a limit. This will prevent fitting when ``center`` is very close to one of the points.
+Note that the value for *q*\ =0 can be calculated only in a limit. This will
+prevent fitting when ``center`` is very close to one of the points.
 
-It would be convenient to have default values of parameters defined, so that peak can be added with one mouse click.
-The height of the peak is equal 0.75 *h* <*R*>. Let's assume that the default <*R*>/*σ*=4. This gives us FWHM=1.31/<*R*>.
+It would be convenient to have default values of parameters defined, so that
+peak can be added with one mouse click.  The height of the peak is equal
+0.75 *h* <*R*>. Let's assume that the default <*R*>/*σ*\ =4. This gives us
+FWHM=1.31/<*R*>.
 
 [to be continued]
 
 ----
 
 1. T. Wejrzanowski, R. Pielaszek, A. Opalińska, H. Matysiak, W. Łojkowski and K.J. Kurzydłowski,
-  *Quantitative methods for nanopowders characterization*,
-  Applied Surface Science 253 (2006) 204–208,
-  <http://dx.doi.org/10.1016/j.apsusc.2006.05.089>
+   *Quantitative methods for nanopowders characterization*,
+   Applied Surface Science 253 (2006) 204–208,
+   http://dx.doi.org/10.1016/j.apsusc.2006.05.089
 
-2. R. Pielaszek, *Analytical expression for diffraction line profile for polydispersive powders*, Appl. Crystallography, Proceedings of the XIX Conference, Kraków, Poland, September 2003. p. 43.
+2. R. Pielaszek,
+   *Analytical expression for diffraction line profile for polydispersive powders*,
+   Appl. Crystallography, Proceedings of the XIX Conference, Kraków, Poland, September 2003. p. 43.
 
- 	  	 
