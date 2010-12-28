@@ -10,7 +10,7 @@ This is the best place for user-contributed articles, HOWTOs, hints or images. Y
 tutorials and screenshots
 ==================
 
- * [[Basic GUI usage|Tutorial-Basics]]
+ * [[Basic GUI usage|TutorialBasics]]
 
 use cases
 ========
