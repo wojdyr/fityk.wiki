@@ -22,6 +22,11 @@ Here is a place where you can describe (in simple words) problems you are solvin
 * [[fitting the Read-Shockley equation to grain boundary energies|ReadShockley]]
 * [[XRD, nanopowders and the shape of peaks|PielaszekSphere]]
 
+scripts
+=======
+
+* [[Upgrading scripts to fityk 0.9.5|UpgradeTo095]]
+
 algorithms
 =========
 
