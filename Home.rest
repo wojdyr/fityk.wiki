@@ -10,43 +10,43 @@ This is the best place for user-contributed articles, HOWTOs, hints or images. Y
 tutorials and screenshots
 ==================
 
- * [[Basic GUI usage|TutorialBasics]]
+* [[Basic GUI usage|TutorialBasics]]
 
 use cases
 ========
 
 Here is a place where you can describe (in simple words) problems you are solving with fityk. It will be useful not only for other users, but also for developers. 
 
-  * [[the simplest case - a single peak|HelloWorld]]
-  * [[plotting x-y data with large number of points (molecular dynamics statistics)|LAMMPS]]
-  * [[fitting the Read-Shockley equation to grain boundary energies|ReadShockley]]
-  * [[XRD, nanopowders and the shape of peaks|PielaszekSphere]]
+* [[the simplest case - a single peak|HelloWorld]]
+* [[plotting x-y data with large number of points (molecular dynamics statistics)|LAMMPS]]
+* [[fitting the Read-Shockley equation to grain boundary energies|ReadShockley]]
+* [[XRD, nanopowders and the shape of peaks|PielaszekSphere]]
 
 algorithms
 =========
 
- * [[inequality constraints|InequalityConstraints]] (how to make a parameter always stay positive?)
+* [[inequality constraints|InequalityConstraints]] (how to make a parameter always stay positive?)
 
 misc
 ====
 
-  * [[Fityk architecture - big picture|Architecture]]
-  * [[the list of publications that mention using fityk|Publications]]
+* [[Fityk architecture - big picture|Architecture]]
+* [[the list of publications that mention using fityk|Publications]]
 
 for developers
 ===========
 
- * fityk-dev_ mailing list
- * libfityk: the *official* API is documented in [source:trunk/src/fityk.h fityk.h] (`doxygen-generated docs`_).
-   This is a small subset of the libfityk API, but the rest can change at any time.
- * Python, Lua and other bindings use the same functions.
- * Bindings for other languages supported by SWIG can be easily generated.
+* fityk-dev_ mailing list
+* libfityk: the *official* API is documented in [source:trunk/src/fityk.h fityk.h] (`doxygen-generated docs`_).
+  This is a small subset of the libfityk API, but the rest can change at any time.
+* Python, Lua and other bindings use the same functions.
+* Bindings for other languages supported by SWIG can be easily generated.
 
 not only for fityk users
 =================
 
-  * [[why the format of the fityk manual was changed from DocBook to ReST|DocBookVsReStructuredText]]
-  * [[how to move mailing lists from SourceForge to Google Groups|MigrationToGoogleGroups]]
+* [[why the format of the fityk manual was changed from DocBook to ReST|DocBookVsReStructuredText]]
+* [[how to move mailing lists from SourceForge to Google Groups|MigrationToGoogleGroups]]
 
 
 .. _manual: http://www.unipress.waw.pl/fityk/docs.html
