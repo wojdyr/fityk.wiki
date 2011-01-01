@@ -8,14 +8,14 @@ GitHub has an issue tracker, but so far the main "issue tracker" is the TODO_ fi
 This is the best place for user-contributed articles, HOWTOs, hints or images. You are encouraged to contribute.
 
 tutorials and screenshots
-==================
+=========================
 
 * [[Basic GUI usage|TutorialBasics]]
 
 use cases
-========
+=========
 
-Here is a place where you can describe (in simple words) problems you are solving with fityk. It will be useful not only for other users, but also for developers. 
+Here is a place where you can describe (in simple words) problems you are solving with fityk. It will be useful not only for other users, but also for developers.
 
 * [[the simplest case - a single peak|HelloWorld]]
 * [[plotting x-y data with large number of points (molecular dynamics statistics)|LAMMPS]]
@@ -28,7 +28,7 @@ scripts
 * [[Upgrading scripts to fityk 0.9.5|UpgradeTo095]]
 
 algorithms
-=========
+==========
 
 * [[inequality constraints|InequalityConstraints]] (how to make a parameter always stay positive?)
 
@@ -39,16 +39,17 @@ misc
 * [[the list of publications that mention using fityk|Publications]]
 
 for developers
-===========
+==============
 
 * fityk-dev_ mailing list
 * libfityk: the *official* API is documented in [source:trunk/src/fityk.h fityk.h] (`doxygen-generated docs`_).
   This is a small subset of the libfityk API, but the rest can change at any time.
 * Python, Lua and other bindings use the same functions.
 * Bindings for other languages supported by SWIG can be easily generated.
+* [[How to add a built-in function|BuiltInFunctions]]
 
 not only for fityk users
-=================
+========================
 
 * [[why the format of the fityk manual was changed from DocBook to ReST|DocBookVsReStructuredText]]
 * [[how to move mailing lists from SourceForge to Google Groups|MigrationToGoogleGroups]]
