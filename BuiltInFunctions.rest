@@ -121,6 +121,3 @@ to verify center, area, height and FWHM properties.
 You are welcome to improve this description and to share
 your function with other users.
 
-..
-  $Id$ 
-
