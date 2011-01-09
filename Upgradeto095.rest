@@ -74,11 +74,11 @@ for listing the same values for multiple datasets, e.g.::
   ...
 
 It is possible to select which points are to be printed by replacing
-``all`` with a condition::
+``all`` with ``if`` followed by a condition::
 
-  =-> print a: x, y # only active points are printed
+  =-> print if a: x, y # only active points are printed
   ...
-  =-> print x > 30 and x < 40: x, y
+  =-> print if x > 30 and x < 40: x, y
   ...
 
 ``info`` arguments are keywords (listed in the manual), functions (%f),
@@ -110,10 +110,11 @@ Both ``info`` and ``print`` can be redirected to a file by appending
   =-> print all: x, y >> foo.dat # export data
   =-> info state >> foo.fit      # save session
 
-With one exception: ``print expression > filename`` does not work,
-because the parser interprets ``>`` as a part of expression.
-There are two workaround: add empty string after the last expression
-(``print 2+3, '' > filename``) or
+With one exception: ``print expression > filename`` does not work
+if the filename is not enclosed in single quotes. That is
+because the parser interprets ``>`` as a part of the expression.
+The workaround is to use quotes: ``print 2+3 > 'filename'``. The same
+result can be achieved with two commands:
 ``delete file filename; print 2+3 >> filename``.
 
 set
