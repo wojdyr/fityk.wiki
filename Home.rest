@@ -43,10 +43,9 @@ for developers
 ==============
 
 * fityk-dev_ mailing list
-* libfityk: the *official* API is documented in [source:trunk/src/fityk.h fityk.h] (`doxygen-generated docs`_).
-  This is a small subset of the libfityk API, but the rest can change at any time.
-* Python, Lua and other bindings use the same functions.
-* Bindings for other languages supported by SWIG can be easily generated.
+* commits can be followed on [[Twitter|http://twitter.com/curvefitting]]
+* libfityk: the *official* API is documented in [[fityk.h|https://github.com/wojdyr/fityk/blob/master/src/fityk.h]].
+  Python, Lua, Perl, Ruby, Java and other bindings use the same functions.
 * [[How to add a built-in function|BuiltInFunctions]]
 
 not only for fityk users
