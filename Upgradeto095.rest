@@ -144,8 +144,8 @@ other changes
 * ``commands ! shell-command``  →  ``exec ! shell-command``
 * ``dump > file``  →  ``info state > file``
 
-* ``numarea(%f, 10, 30, 100)   →   ``%f.numarea(10, 30, 100)``
-* ``numarea(F, 10, 30, 100)   →   ``F.numarea(10, 30, 100)``
+* ``numarea(%f, 10, 30, 100)``   →   ``%f.numarea(10, 30, 100)``
+* ``numarea(F, 10, 30, 100)``   →   ``F.numarea(10, 30, 100)``
 
 * ``F -= %f``   →   not possible (use ``delete %f`` or ``F = ...``)
 
