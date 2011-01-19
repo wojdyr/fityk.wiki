@@ -1,17 +1,17 @@
 Fityk Wiki
 ##########
 
-The wiki here is complementary to the manual_.
+This is the best place for user-contributed articles, HOWTOs, hints or images. You are encouraged to contribute.
 
 GitHub has an issue tracker, but so far the main "issue tracker" is the TODO_ file
 + `mailing lists <http://groups.google.com/group/fityk-users/>`_ for communication.
 
-This is the best place for user-contributed articles, HOWTOs, hints or images. You are encouraged to contribute.
+docs
+====
 
-tutorials and screenshots
-=========================
-
-* [[Basic GUI usage|TutorialBasics]]
+* External:  the manual for `the last release <http://fityk.nieto.pl/fityk-manual.html>`_
+  and the manual prepared for `the next version <http://fityk.nieto.pl/latest/fityk-manual.html>`_
+* [[Tutorial - Basic GUI usage|TutorialBasics]]
 
 use cases
 =========
@@ -55,7 +55,6 @@ not only for fityk users
 * [[how to move mailing lists from SourceForge to Google Groups|MigrationToGoogleGroups]]
 
 
-.. _manual: http://fityk.nieto.pl/fityk-manual.html
 .. _TODO: https://github.com/wojdyr/fityk/raw/master/TODO
 .. _INSTALL: https://github.com/wojdyr/fityk/raw/master/INSTALL
 .. _doxygen-generated docs: http://www.unipress.waw.pl/fityk/doxygen/html/namespacefityk.html
