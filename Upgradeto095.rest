@@ -149,6 +149,8 @@ other changes
 
 * ``F -= %f``   →   not possible (use ``delete %f`` or ``F = ...``)
 
+* ``F.param = $variable``   ->   ``F[*].param = $variable``
+
 * Added ``delete file filename``.
   It is not an error to try to delete a non-existing file.
 
