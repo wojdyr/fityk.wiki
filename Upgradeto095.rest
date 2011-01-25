@@ -7,8 +7,8 @@ has been rewritten.
 
 The GUI should work like in previous versions.
 Users who maintain fityk scripts may use
-this converter [will be uploaded later]
-(in Python) to update the scripts.
+this converter (written in Python): https://gist.github.com/794253
+to update the scripts.
 After using the converter scripts may require manual tweaking.
 
 As usually, feedback is welcome.
@@ -121,7 +121,7 @@ set
 * all keyword values are lowercase
 * removed ``formula_export_style`` (there are separate ``info`` arguments
   for different styles: ``info formula`` and ``info gnuplot_formula``
-* removed ``guess_at_center_pm``
+* removed ``guess_at_center_pm`` and ``can_cancel_guess``
 * ``info_numeric_format`` → ``numeric_format``
 * instead of 3 possible values of ``autoplot``, there are now two boolean
   options: ``autoplot`` and ``fit_replot``.
@@ -152,3 +152,4 @@ other changes
 * Added ``delete file filename``.
   It is not an error to try to delete a non-existing file.
 
+* error in script stops the script now
