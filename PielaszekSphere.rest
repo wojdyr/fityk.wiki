@@ -1,7 +1,8 @@
 Complicated formula
-########################
+###################
 
 Quoting [1]:
+
   It has been shown that the diffraction peak profile for a polydispersive powder can be expressed as [2]:
 
   .. image:: img/pielaszek-sphere.png
