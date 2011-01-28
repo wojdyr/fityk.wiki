@@ -23,8 +23,9 @@ derive an analytical formula of peak shape assuming the log-normal
 distribution), and there is no strain.
 
 The intensity and position of peak should be adjustable.
-We replace the constant factor 1/sqrt(2*pi) with variable *h*
-and add parameter ``center`` (position) by substituting *x* with *q*: ``q = x-center``.
+We replace the constant factor (2 *π*)\ :sup:`−1/2`  with variable *h*
+and we add a parameter for the maximum position (``center``).
+The latter can be easily done by substituting *x* with *q*: ``q = x-center``.
 
 Now we can define the formula in Fityk::
 
@@ -43,10 +44,20 @@ prevent fitting when ``center`` is very close to one of the points.
 
 It would be convenient to have default values of parameters defined, so that
 peak can be added with one mouse click.  The height of the peak is equal
-0.75 *h* <*R*>. Let's assume that the default <*R*>/*σ*\ =4. This gives us
-FWHM=1.31/<*R*>.
+0.75 *h* <*R*>. Let's assume that the default <*R*>/*σ*\ =4.
+The peak detection algorithm can estimates values of
+``center`` (position), ``height``, ``area``
+and ``hwhm`` (half width at half maximum).
+
+::
+
+  define Pielaszek(h=0.4*height*hwhm, center=center+1e-5, r=3.2/hwhm, s=0.8/hwhm) = ...
 
 [to be continued]
+
+2011.01.28:
+There are some problems with user-defined functions in the latest versions (0.9.5-6) that are investigated now.
+Ver. 0.9.4 worked fine with the above formula.
 
 R. Pielaszek derived also a similar formula with the assumption of cubic grains (not published).
 This formula is implemented in Fityk as a built-in function PielaszekCube.
