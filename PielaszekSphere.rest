@@ -22,6 +22,9 @@ gamma distribution (which is similar to log-normal; AFAIK it's not possible to
 derive an analytical formula of peak shape assuming the log-normal
 distribution), and there is no strain.
 
+R. Pielaszek derived also a similar formula with the assumption of cubic grains (not published).
+This formula is implemented in Fityk as a built-in function PielaszekCube.
+
 We can easily play with this formula in Fityk. First, note that the formula is
 multiplied by the constant factor 1/sqrt(2*pi). Let's replace it with variable
 *h*. We also need to allow fitting of the center of the peak, which can be done
