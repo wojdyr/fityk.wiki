@@ -7,7 +7,7 @@ Quoting [1]:
   .. image:: img/pielaszek-sphere.png
 
   where *q* is the scattering vector, <*R*> is the average grain size (in image
-  analysis denoted by *E*(*d*)) and *σ* is the standard deviation (indicated
+  analysis denoted by *E*\ (\ *d*)) and *σ* is the standard deviation (indicated
   also as SD(*d*)) of the grain size. The above expression assumes that grain
   sizes obey a Gamma distribution[...] that is a good approximation of the
   log-normal distribution in practical applications.
