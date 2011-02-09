@@ -56,8 +56,6 @@ such a peak can be created with one click::
 The peak position is shifted a bit (by 10\ :sup:`−5`) to avoid evaluation of the formula for *q*\ =0
 (at least at the beginning).
 
-**Note: User-defined functions are buggy in the latest versions (0.9.5-6). It has been fixed in git and a new version will be released in a few days.**
-
 R. Pielaszek derived also a similar formula with the assumption of cubic grains (not published).
 This formula is implemented in Fityk as a built-in function PielaszekCube.
 
