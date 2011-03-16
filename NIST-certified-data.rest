@@ -1,4 +1,3 @@
-
 NIST provides datasets with certified values for a variety of statistical methods, including 27 datasets for nonlinear regression testing: http://www.itl.nist.gov/div898/strd/nls/nls_main.shtml
 
 Let's start with the first dataset, `Misra1a <http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Misra1a.dat>`_.
@@ -17,8 +16,8 @@ Since the certified values in the NIST files are presented in the scientific for
 
 Now let's prepare the model with the initial values from *Start 1*::
 
-define Misra1a(b1, b2) = b1*(1-exp(-b2*x))
-F = Misra1a(~500, ~0.0001)
+   define Misra1a(b1, b2) = b1*(1-exp(-b2*x))
+   F = Misra1a(~500, ~0.0001)
 
 To fit the data with a very high precision we may need to change the stopping criteria::
 
