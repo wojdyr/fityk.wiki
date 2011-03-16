@@ -1,0 +1,38 @@
+
+NIST provides datasets with certified values for a variety of statistical methods, including 27 datasets for nonlinear regression testing: http://www.itl.nist.gov/div898/strd/nls/nls_main.shtml
+
+Let's start with the first dataset, `Misra1a <http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Misra1a.dat>`_.
+
+Fityk can read the data directly from Misra1a.dat, automatically skipping description, but since the file has *y* in the first column and *x* in the second, we need to swap *x* and *y*. Also, we ensure that standard deviation of all *y*'s is 1::
+
+   @0 < Misra1a.dat
+   Y=x, X=y, S=1
+
+To change the zoom to view all the data click the *Zoom All* icon in the GUI or type ``plot []`` in the CLI.
+In the GUI you may increase the size of points, to make them more visible.
+
+Since the certified values in the NIST files are presented in the scientific format with 11 decimal places, we set the same format in Fityk::
+
+   set numeric_format='%.10E'
+
+Now let's prepare the model with the initial values from *Start 1*::
+
+define Misra1a(b1, b2) = b1*(1-exp(-b2*x))
+F = Misra1a(~500, ~0.0001)
+
+To fit the data with a very high precision we may need to change the stopping criteria::
+
+   =-> set lm_stop_rel_change=1e-20
+   =-> fit
+   Fitting 2 (of 2) parameters to 14 points ...
+   In L-M method: lambda=1e+15 > 1e+15, stopped.
+   levenberg_marquardt: 100 iterations, 101 evaluations, 0.01 s. of CPU time.
+   WSSR: 1.2455138894E-01 (-99.9988%)
+   =-> i errors
+   Standard errors:
+   $_1 = 2.3894212918E+02 +- 2.7070075241E+00
+   $_2 = 5.5015643181E-04 +- 7.2668688436E-06
+
+If Fityk was compiled with the option to use quadruple precision for calculations (``QUAD_PRECISION`` set to 1 in ``fityk.h``) we get exactly the same numbers as the certified values. With the double precision used (which is the default) the parameters and standard deviations differ at 10th or 11th decimal place.
+
+TO BE CONTINUED... (26 more datasets to go)
