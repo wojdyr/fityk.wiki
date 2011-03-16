@@ -1,6 +1,12 @@
-NIST provides datasets with certified values for a variety of statistical methods, including 27 datasets for nonlinear regression testing: http://www.itl.nist.gov/div898/strd/nls/nls_main.shtml
+Statistical Reference Datasets (StRD) from NIST
+===============================================
 
-Let's start with the first dataset, `Misra1a <http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Misra1a.dat>`_.
+NIST provides datasets with certified values for a variety of statistical methods, including 27 datasets for nonlinear regression testing: http://www.itl.nist.gov/div898/strd/nls/nls_main.shtml. These datasets can help to assess the accuracy of software.
+
+Misra1a
+-------
+
+Let's start with the first dataset, Misra1a_.
 
 Fityk can read the data directly from Misra1a.dat, automatically skipping description, but since the file has *y* in the first column and *x* in the second, we need to swap *x* and *y*. Also, we ensure that standard deviation of all *y*'s is 1::
 
@@ -34,4 +40,32 @@ To fit the data with a very high precision we may need to change the stopping cr
 
 If Fityk was compiled with the option to use quadruple precision for calculations (``QUAD_PRECISION`` set to 1 in ``fityk.h``) we get exactly the same numbers as the certified values. With the double precision used (which is the default) the parameters and standard deviations differ at 10th or 11th decimal place.
 
-TO BE CONTINUED... (26 more datasets to go)
+Chwirut2_
+--------
+::
+
+   define Chwirut2(b1, b2, b3) = exp(-b1*x)/(b2+b3*x)
+   F = Chwirut2(~0.1, ~0.01, ~0.02)
+
+We get exactly the certified results using quadruple precision::
+
+   =-> i errors
+   Standard errors:
+   $_1 = 1.6657666537E-01 +- 3.8303286810E-02
+   $_2 = 5.1653291286E-03 +- 6.6621605126E-04
+   $_3 = 1.2150007096E-02 +- 1.5304234767E-03
+
+Chwirut1_
+--------
+::
+
+   define Chwirut1(b1, b2, b3) = exp(-b1*x)/(b2+b3*x)
+   F = Chwirut1(~0.1, ~0.01, ~0.02)
+
+
+
+.. _Misra1a: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Misra1a.dat
+.. _Chwirut2: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Chwirut2.dat
+.. _Chwirut1: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Chwirut1.dat
+
+TO BE CONTINUED... (25 more datasets to go)
