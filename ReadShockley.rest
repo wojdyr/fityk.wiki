@@ -1,4 +1,3 @@
-
 Read-Shockley equation
 ######################
 
@@ -41,8 +40,8 @@ Then, with a couple of mouse clicks, we fit the equation to data:
    :align: center
 
 In this case the data are energies of SiC symmetric tilt GBs, calculated from
-MD simulations with Tersoff potential.
-We got values *k*\ =1.6 J/m\ :sup:`2`, *α*\ =2.8.
+MD simulations with Tersoff potential. The details are given in:
+M. Wojdyr et al., `Modelling Simul. Mater. Sci. Eng. 18 (2010) 075009 <http://dx.doi.org/10.1088/0965-0393/18/7/075009>`_.
 
 ----
 
