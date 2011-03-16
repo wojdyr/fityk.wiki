@@ -22,6 +22,7 @@ Here is a place where you can describe (in simple words) problems you are solvin
 * [[plotting x-y data with large number of points (molecular dynamics statistics)|LAMMPS]]
 * [[fitting the Read-Shockley equation to grain boundary energies|ReadShockley]]
 * [[XRD, nanopowders and the shape of peaks|PielaszekSphere]]
+* [[nonlinear regression results certified by NIST|NIST-certified-data]]
 
 scripts
 =======
