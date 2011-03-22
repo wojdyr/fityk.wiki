@@ -1,22 +1,24 @@
 Statistical Reference Datasets (StRD) from NIST
 ===============================================
 
-NIST provides datasets with certified values for a variety of statistical methods, including 27 datasets for nonlinear regression testing: http://www.itl.nist.gov/div898/strd/nls/nls_main.shtml. These datasets can help to assess the accuracy of software.
+NIST provides datasets for assessment of software accuracy for a variety of statistical methods. 27 datasets are provided for nonlinear regression testing: http://www.itl.nist.gov/div898/strd/nls/nls_main.shtml. This page describes how the program was tested and presents the results.
 
-Misra1a
+Fityk gives more accurate results than in two other programs that we also tested.
+That is a bit surprising, because, like most of curve fitting programs,
+it uses (by default) Levenberg-Marquardt method and double precision for floating point numbers.
+
+Misra1a_
 -------
 
-Let's start with the first dataset, Misra1a_.
-
-Fityk can read the data directly from Misra1a.dat, automatically skipping description, but since the file has *y* in the first column and *x* in the second, we need to swap *x* and *y*. Also, we ensure that standard deviation of all *y*'s is 1::
+Fityk can read the data directly from Misra1a.dat, automatically skipping description, but since the file has *y* in the first column and *x* in the second, we need to swap *x* and *y*. Also, we ensure that the standard deviation of all *y*'s is 1::
 
    @0 < Misra1a.dat
    Y=x, X=y, S=1
 
-To change the zoom to view all the data click the *Zoom All* icon in the GUI or type ``plot []`` in the CLI.
-In the GUI you may increase the size of points, to make them more visible.
+After swapping the axes, you may click the *Zoom All* button in the GUI (or type ``plot []`` in the CLI).
+Since this dataset has only a few points, it is a good idea to increase the size of the points (in GUI) to make them more visible.
 
-Since the certified values in the NIST files are presented in the scientific format with 11 decimal places, we set the same format in Fityk::
+The certified values in the NIST files are presented in the scientific format with 11 decimal places. It is possible to set the same format in Fityk::
 
    set numeric_format='%.10E'
 
@@ -25,7 +27,7 @@ Now let's prepare the model with the initial values from *Start 1*::
    define Misra1a(b1, b2) = b1*(1-exp(-b2*x))
    F = Misra1a(~500, ~0.0001)
 
-To fit the data with a very high precision we may need to change the stopping criteria::
+To fit the data with a very high precision we change the stopping criteria::
 
    =-> set lm_stop_rel_change=1e-20
    =-> fit
@@ -38,7 +40,13 @@ To fit the data with a very high precision we may need to change the stopping cr
    $_1 = 2.3894212918E+02 +- 2.7070075241E+00
    $_2 = 5.5015643181E-04 +- 7.2668688436E-06
 
-If Fityk was compiled with the option to use quadruple precision for calculations (``QUAD_PRECISION`` set to 1 in ``fityk.h``) we get exactly the same numbers as the certified values. With the double precision used (which is the default) the parameters and standard deviations differ at 10th or 11th decimal place.
+If Fityk was compiled with the option to use the ``long double`` type for calculations
+(``USE_LONG_DOUBLE`` set to 1 in 
+`fityk.h <https://github.com/wojdyr/fityk/blob/master/src/fityk.h>`_)
+we get exactly the same numbers as the certified values.
+With the double precision used (which is the default) the parameters and standard deviations
+differ at 10th or 11th decimal place. All the results shown below are obtained with (only)
+double precision.
 
 Chwirut2_
 --------
