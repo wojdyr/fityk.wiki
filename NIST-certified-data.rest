@@ -6,11 +6,12 @@ statistical methods. 27 datasets are provided for nonlinear regression testing:
 http://www.itl.nist.gov/div898/strd/nls/nls_main.shtml.
 This page describes how the program was tested and presents the results.
 
-Fityk gives more accurate results than in two other programs that we also
-tested.  That is a bit surprising, because, like most of curve fitting
+Fityk gives more accurate results than two other programs that we also
+tested. This is a bit surprising, because, like most of the curve fitting
 programs, it uses (by default) Levenberg-Marquardt method and double precision
-for floating point numbers. In all cases *Residual Sum of Squares* was
-exactly the same as the certified value, so it is not compared below.
+for floating point numbers. In all the cases sum of squared residuals
+(*Residual Sum of Squares* in StRD)
+is exactly the same as certified values, so it is not listed below.
 
 Misra1a_
 --------
@@ -71,6 +72,7 @@ b2  fityk/double  5.5015643168E-04      7.2668688435E-06
 
 Chwirut2_
 ---------
+
 ::
 
    define Chwirut2(b1, b2, b3) = exp(-b1*x)/(b2+b3*x)
@@ -84,7 +86,7 @@ Again, we get exactly the certified results using the ``long double`` type::
    $_2 = 5.1653291286E-03 +- 6.6621605126E-04
    $_3 = 1.2150007096E-02 +- 1.5304234767E-03
 
-And the only difference when using ``double`` is *b2* on 11th place.
+And the only difference when using ``double`` is in *b2* on 11th place.
 
 ================  ================      ==================
      \            Parameter             Standard Deviation
@@ -98,8 +100,10 @@ b3  certified     1.2150007096E-02      1.5304234767E-03
 b3  fityk/double  1.2150007096E-02      1.5304234767E-03
 ================  ================      ==================
 
+
 Chwirut1_
 ---------
+
 ::
 
    define Chwirut1(b1, b2, b3) = exp(-b1*x)/(b2+b3*x)
@@ -117,8 +121,9 @@ b3  certified     1.0530908399E-02      7.9281847748E-04
 b3  fityk/double  1.0530908402E-02      7.9281847747E-04
 ================  ================      ==================
 
+
 Lanczos3_
-_________
+---------
 
 ::
 
@@ -149,7 +154,7 @@ b6  fityk/double  4.9863565087E+00      3.4436403007E-02
 
 
 Gauss1_
-_______
+-------
 
 ::
 
@@ -188,7 +193,7 @@ b8  fityk/double  1.8389389025E+01      2.0134312832E-01
 
 
 Gauss2_
-_______
+-------
 
 ::
 
@@ -225,7 +230,7 @@ b8  fityk/double  1.9525972637E+01      2.6416549394E-01
 
 
 DanWood_
-________
+--------
 
 ::
 
@@ -253,7 +258,7 @@ Misra1b_
    define Misra1b(b1, b2) = b1 * (1-(1+b2*x/2)^(-2))
    F = Misra1b(~500, ~0.0001)
 
-Again, exactly the certified results.
+Again, we get exactly the certified results.
 
 ================  ================      ==================
      \            Parameter             Standard Deviation
@@ -263,6 +268,7 @@ b1  fityk/double  3.3799746163E+02      3.1643950207E+00
 b2  certified     3.9039091287E-04      4.2547321834E-06
 b2  fityk/double  3.9039091287E-04      4.2547321834E-06
 ================  ================      ==================
+
 
 Kirby2_
 -------
@@ -291,7 +297,72 @@ b5  certified      2.1664802578E-05      2.0129761919E-07
 b5  fityk/double   2.1664802573E-05      2.0129761914E-07
 ================  =================      ==================
 
-TO BE CONTINUED... (18 more datasets to go)
+
+Hahn1_
+------
+
+::
+
+   define Hahn1(b1, b2, b3, b4, b5, b6, b7) = (b1+b2*x+b3*x^2+b4*x^3) / (1+b5*x+b6*x^2+b7*x^3)
+   F = Hahn1(~10, ~-1, ~0.05, ~-0.00001, ~-0.05, ~0.001, ~-0.000001)
+
+================  =================      ==================
+     \             Parameter             Standard Deviation
+b1  certified      1.0776351733E+00      1.7070154742E-01
+b1  fityk/double   1.0776351730E+00      1.7070154741E-01
+
+b2  certified     -1.2269296921E-01      1.2000289189E-02
+b2  fityk/double  -1.2269296919E-01      1.2000289189E-02
+
+b3  certified      4.0863750610E-03      2.2508314937E-04
+b3  fityk/double   4.0863750606E-03      2.2508314935E-04
+
+b4  certified     -1.4262662514E-06      2.7578037666E-07
+b4  fityk/double  -1.4262662508E-06      2.7578037665E-07
+
+b5  certified     -5.7609940901E-03      2.4712888219E-04
+b5  fityk/double  -5.7609940903E-03      2.4712888218E-04
+
+b6  certified      2.4053735503E-04      1.0449373768E-05
+b6  fityk/double   2.4053735501E-04      1.0449373767E-05
+
+b7  certified     -1.2314450199E-07      1.3027335327E-08
+b7  fityk/double  -1.2314450196E-07      1.3027335327E-08
+================  =================      ==================
+
+
+Dataset *Nelson* has 2 predictors (x1 and x2), Fityk does not handle 3D data,
+we skip this test.
+
+
+MGH17_
+------
+
+::
+
+   define MGH17(b1, b2, b3, b4, b5) = b1 + b2*exp(-x*b4) + b3*exp(-x*b5)
+   F = MGH17(~0.5, ~1.5, ~-1, ~0.01, ~0.02)
+
+================  =================      ==================
+     \             Parameter             Standard Deviation
+b1  certified      3.7541005211E-01      2.0723153551E-03
+b1  fityk/double   3.7541005211E-01      2.0723153551E-03
+
+b2  certified      1.9358469127E+00      2.2031669222E-01
+b2  fityk/double   1.9358469126E+00      2.2031669217E-01
+
+b3  certified     -1.4646871366E+00      2.2175707739E-01
+b3  fityk/double  -1.4646871365E+00      2.2175707733E-01
+
+b4  certified      1.2867534640E-02      4.4861358114E-04
+b4  fityk/double   1.2867534640E-02      4.4861358109E-04
+
+b5  certified      2.2122699662E-02      8.9471996575E-04
+b5  fityk/double   2.2122699662E-02      8.9471996569E-04
+================  =================      ==================
+
+
+TO BE CONTINUED... (16 more datasets to go)
 
 .. _Misra1a: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Misra1a.dat
 .. _Chwirut2: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Chwirut2.dat
@@ -302,4 +373,6 @@ TO BE CONTINUED... (18 more datasets to go)
 .. _DanWood: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/DanWood.dat
 .. _Misra1b: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Misra1b.dat
 .. _Kirby2: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Kirby2.dat
+.. _Hahn1: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Hahn1.dat
+.. _MGH17: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/MGH17.dat
 
