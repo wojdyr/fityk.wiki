@@ -1,24 +1,35 @@
 Statistical Reference Datasets (StRD) from NIST
 ===============================================
 
-NIST provides datasets for assessment of software accuracy for a variety of statistical methods. 27 datasets are provided for nonlinear regression testing: http://www.itl.nist.gov/div898/strd/nls/nls_main.shtml. This page describes how the program was tested and presents the results.
+NIST provides datasets for assessment of software accuracy for a variety of
+statistical methods. 27 datasets are provided for nonlinear regression testing:
+http://www.itl.nist.gov/div898/strd/nls/nls_main.shtml.
+This page describes how the program was tested and presents the results.
 
-Fityk gives more accurate results than in two other programs that we also tested.
-That is a bit surprising, because, like most of curve fitting programs,
-it uses (by default) Levenberg-Marquardt method and double precision for floating point numbers.
+Fityk gives more accurate results than in two other programs that we also
+tested.  That is a bit surprising, because, like most of curve fitting
+programs, it uses (by default) Levenberg-Marquardt method and double precision
+for floating point numbers. In all cases *Residual Sum of Squares* was
+exactly the same as the certified value, so it is not compared below.
 
 Misra1a_
--------
+--------
 
-Fityk can read the data directly from Misra1a.dat, automatically skipping description, but since the file has *y* in the first column and *x* in the second, we need to swap *x* and *y*. Also, we ensure that the standard deviation of all *y*'s is 1::
+Fityk can read the data directly from Misra1a.dat, automatically skipping
+description, but since the file has *y* in the first column and *x* in the
+second, we need to swap *x* and *y*. Also, we ensure that the standard
+deviation of all *y*'s is 1::
 
    @0 < Misra1a.dat
    Y=x, X=y, S=1
 
-After swapping the axes, you may click the *Zoom All* button in the GUI (or type ``plot []`` in the CLI).
-Since this dataset has only a few points, it is a good idea to increase the size of the points (in GUI) to make them more visible.
+After swapping the axes, you may click the *Zoom All* button in the GUI (or
+type ``plot []`` in the CLI).  Since this dataset has only a few points, it is
+a good idea to increase the size of the points (in GUI) to make them more
+visible.
 
-The certified values in the NIST files are presented in the scientific format with 11 decimal places. It is possible to set the same format in Fityk::
+The certified values in the NIST files are presented in the scientific format
+with 11 decimal places. It is possible to set the same format in Fityk::
 
    set numeric_format='%.10E'
 
@@ -40,22 +51,32 @@ To fit the data with a very high precision we change the stopping criteria::
    $_1 = 2.3894212918E+02 +- 2.7070075241E+00
    $_2 = 5.5015643181E-04 +- 7.2668688436E-06
 
-If Fityk was compiled with the option to use the ``long double`` type for calculations
-(``USE_LONG_DOUBLE`` set to 1 in 
+If Fityk was compiled with the option to use the ``long double`` type for
+calculations (``USE_LONG_DOUBLE`` set to 1 in
 `fityk.h <https://github.com/wojdyr/fityk/blob/master/src/fityk.h>`_)
 we get exactly the same numbers as the certified values.
-With the double precision used (which is the default) the parameters and standard deviations
-differ at 10th or 11th decimal place. All the results shown below are obtained with (only)
-double precision.
+With the double precision used (which is the default) the parameters and
+standard deviations differ at 10th or 11th decimal place.
+All the results shown below are obtained with (only) double precision.
+
+================  ================      ==================
+     \            Parameter             Standard Deviation
+b1  certified     2.3894212918E+02      2.7070075241E+00
+b1  fityk/double  2.3894212923E+02      2.7070075253E+00
+
+b2  certified     5.5015643181E-04      7.2668688436E-06
+b2  fityk/double  5.5015643168E-04      7.2668688435E-06
+================  ================      ==================
+
 
 Chwirut2_
---------
+---------
 ::
 
    define Chwirut2(b1, b2, b3) = exp(-b1*x)/(b2+b3*x)
    F = Chwirut2(~0.1, ~0.01, ~0.02)
 
-We get exactly the certified results using quadruple precision::
+Again, we get exactly the certified results using the ``long double`` type::
 
    =-> i errors
    Standard errors:
@@ -63,17 +84,222 @@ We get exactly the certified results using quadruple precision::
    $_2 = 5.1653291286E-03 +- 6.6621605126E-04
    $_3 = 1.2150007096E-02 +- 1.5304234767E-03
 
+And the only difference when using ``double`` is *b2* on 11th place.
+
+================  ================      ==================
+     \            Parameter             Standard Deviation
+b1  certified     1.6657666537E-01      3.8303286810E-02
+b1  fityk/double  1.6657666537E-01      3.8303286810E-02
+
+b2  certified     5.1653291286E-03      6.6621605126E-04
+b2  fityk/double  5.1653291285E-03      6.6621605127E-04
+
+b3  certified     1.2150007096E-02      1.5304234767E-03
+b3  fityk/double  1.2150007096E-02      1.5304234767E-03
+================  ================      ==================
+
 Chwirut1_
---------
+---------
 ::
 
    define Chwirut1(b1, b2, b3) = exp(-b1*x)/(b2+b3*x)
    F = Chwirut1(~0.1, ~0.01, ~0.02)
 
+================  ================      ==================
+     \            Parameter             Standard Deviation
+b1  certified     1.9027818370E-01      2.1938557035E-02
+b1  fityk/double  1.9027818358E-01      2.1938557029E-02
 
+b2  certified     6.1314004477E-03      3.4500025051E-04
+b2  fityk/double  6.1314004468E-03      3.4500025053E-04
+
+b3  certified     1.0530908399E-02      7.9281847748E-04
+b3  fityk/double  1.0530908402E-02      7.9281847747E-04
+================  ================      ==================
+
+Lanczos3_
+_________
+
+::
+
+   define Lanczos3(b1, b2, b3, b4, b5, b6) = b1*exp(-b2*x) + b3*exp(-b4*x) + b5*exp(-b6*x)
+   F = Lanczos3(~1.2, ~0.3, ~5.6, ~5.5, ~6.5, ~7.6)
+
+
+================  ================      ==================
+     \            Parameter             Standard Deviation
+b1  certified     8.6816414977E-02      1.7197908859E-02
+b1  fityk/double  8.6816415134E-02      1.7197908832E-02
+
+b2  certified     9.5498101505E-01      9.7041624475E-02
+b2  fityk/double  9.5498101593E-01      9.7041624152E-02
+
+b3  certified     8.4400777463E-01      4.1488663282E-02
+b3  fityk/double  8.4400777500E-01      4.1488663264E-02
+
+b4  certified     2.9515951832E+00      1.0766312506E-01
+b4  fityk/double  2.9515951842E+00      1.0766312488E-01
+
+b5  certified     1.5825685901E+00      5.8371576281E-02
+b5  fityk/double  1.5825685896E+00      5.8371576235E-02
+
+b6  certified     4.9863565084E+00      3.4436403035E-02
+b6  fityk/double  4.9863565087E+00      3.4436403007E-02
+================  ================      ==================
+
+
+Gauss1_
+_______
+
+::
+
+   define Gauss1(b1, b2, b3, b4, b5, b6, b7, b8) = b1*exp(-b2*x) + b3*exp(-(x-b4)^2 / b5^2) + b6*exp(-(x-b7)^2 / b8^2)
+   F = Gauss1(~97.0, ~0.009, ~100.0, ~65.0, ~20.0, ~70.0, ~178.0, ~16.5)
+
+This is the first dataset that gives all 11 digits in all results the same
+as the NIST certified values.
+
+================  ================      ==================
+     \            Parameter             Standard Deviation
+b1  certified     9.8778210871E+01      5.7527312730E-01
+b1  fityk/double  9.8778210871E+01      5.7527312730E-01
+
+b2  certified     1.0497276517E-02      1.1406289017E-04
+b2  fityk/double  1.0497276517E-02      1.1406289017E-04
+
+b3  certified     1.0048990633E+02      5.8831775752E-01
+b3  fityk/double  1.0048990633E+02      5.8831775752E-01
+
+b4  certified     6.7481111276E+01      1.0460593412E-01
+b4  fityk/double  6.7481111276E+01      1.0460593412E-01
+
+b5  certified     2.3129773360E+01      1.7439951146E-01
+b5  fityk/double  2.3129773360E+01      1.7439951146E-01
+
+b6  certified     7.1994503004E+01      6.2622793913E-01
+b6  fityk/double  7.1994503004E+01      6.2622793913E-01
+
+b7  certified     1.7899805021E+02      1.2436988217E-01
+b7  fityk/double  1.7899805021E+02      1.2436988217E-01
+
+b8  certified     1.8389389025E+01      2.0134312832E-01
+b8  fityk/double  1.8389389025E+01      2.0134312832E-01
+================  ================      ==================
+
+
+Gauss2_
+_______
+
+::
+
+   define Gauss2(b1, b2, b3, b4, b5, b6, b7, b8) = b1*exp(-b2*x) + b3*exp(-(x-b4)^2 / b5^2) + b6*exp(-(x-b7)^2 / b8^2)
+   F = Gauss2(~97.0, ~0.009, ~100.0, ~65.0, ~20.0, ~70.0, ~178.0, ~16.5)
+
+
+================  ================      ==================
+     \            Parameter             Standard Deviation
+b1  certified     9.9018328406E+01      5.3748766879E-01
+b1  fityk/double  9.9018328406E+01      5.3748766879E-01
+
+b2  certified     1.0994945399E-02      1.3335306766E-04
+b2  fityk/double  1.0994945399E-02      1.3335306766E-04
+
+b3  certified     1.0188022528E+02      5.9217315772E-01
+b3  fityk/double  1.0188022528E+02      5.9217315773E-01
+
+b4  certified     1.0703095519E+02      1.5006798316E-01
+b4  fityk/double  1.0703095519E+02      1.5006798316E-01
+
+b5  certified     2.3578584029E+01      2.2695595067E-01
+b5  fityk/double  2.3578584028E+01      2.2695595067E-01
+
+b6  certified     7.2045589471E+01      6.1721965884E-01
+b6  fityk/double  7.2045589471E+01      6.1721965883E-01
+
+b7  certified     1.5327010194E+02      1.9466674341E-01
+b7  fityk/double  1.5327010194E+02      1.9466674342E-01
+
+b8  certified     1.9525972636E+01      2.6416549393E-01
+b8  fityk/double  1.9525972637E+01      2.6416549394E-01
+================  ================      ==================
+
+
+DanWood_
+________
+
+::
+
+   define DanWood(b1, b2) = b1*x^b2
+   F = DanWood(~1, ~5)
+
+All digits the same.
+
+================  ================      ==================
+     \            Parameter             Standard Deviation
+b1  certified     7.6886226176E-01      1.8281973860E-02
+b1  fityk/double  7.6886226176E-01      1.8281973860E-02
+
+b2  certified     3.8604055871E+00      5.1726610913E-02
+b2  fityk/double  3.8604055871E+00      5.1726610913E-02
+
+================  ================      ==================
+
+
+Misra1b_
+--------
+
+::
+
+   define Misra1b(b1, b2) = b1 * (1-(1+b2*x/2)^(-2))
+   F = Misra1b(~500, ~0.0001)
+
+Again, exactly the certified results.
+
+================  ================      ==================
+     \            Parameter             Standard Deviation
+b1  certified     3.3799746163E+02      3.1643950207E+00
+b1  fityk/double  3.3799746163E+02      3.1643950207E+00
+
+b2  certified     3.9039091287E-04      4.2547321834E-06
+b2  fityk/double  3.9039091287E-04      4.2547321834E-06
+================  ================      ==================
+
+Kirby2_
+-------
+
+::
+
+   define Kirby2(b1, b2, b3, b4, b5) = (b1 + b2*x + b3*x^2) / (1 + b4*x + b5*x^2)
+   F = Kirby2(~2, ~-0.1, ~0.003, ~-0.001, ~0.00001)
+
+
+================  =================      ==================
+     \             Parameter             Standard Deviation
+b1  certified      1.6745063063E+00      8.7989634338E-02
+b1  fityk/double   1.6745063047E+00      8.7989634326E-02
+
+b2  certified     -1.3927397867E-01      4.1182041386E-03
+b2  fityk/double  -1.3927397859E-01      4.1182041376E-03
+
+b3  certified      2.5961181191E-03      4.1856520458E-05
+b3  fityk/double   2.5961181182E-03      4.1856520445E-05
+
+b4  certified     -1.7241811870E-03      5.8931897355E-05
+b4  fityk/double  -1.7241811882E-03      5.8931897332E-05
+
+b5  certified      2.1664802578E-05      2.0129761919E-07
+b5  fityk/double   2.1664802573E-05      2.0129761914E-07
+================  =================      ==================
+
+TO BE CONTINUED... (18 more datasets to go)
 
 .. _Misra1a: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Misra1a.dat
 .. _Chwirut2: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Chwirut2.dat
 .. _Chwirut1: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Chwirut1.dat
+.. _Lanczos3: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Lanczos3.dat
+.. _Gauss1: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Gauss1.dat
+.. _Gauss2: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Gauss2.dat
+.. _DanWood: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/DanWood.dat
+.. _Misra1b: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Misra1b.dat
+.. _Kirby2: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Kirby2.dat
 
-TO BE CONTINUED... (25 more datasets to go)
