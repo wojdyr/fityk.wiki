@@ -1,7 +1,8 @@
 Statistical Reference Datasets (StRD) from NIST
 ===============================================
 
-NIST provides datasets for assessment of software accuracy for a variety of
+National Institute of Standards and Technology (U.S.)
+provides datasets for assessment of software accuracy for a variety of
 statistical methods. 27 datasets are provided for nonlinear regression testing:
 http://www.itl.nist.gov/div898/strd/nls/nls_main.shtml.
 This page describes how the program was tested and presents the results.
