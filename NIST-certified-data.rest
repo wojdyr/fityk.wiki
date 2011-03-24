@@ -59,7 +59,8 @@ calculations (``USE_LONG_DOUBLE`` set to 1 in
 we get exactly the same numbers as the certified values.
 With the double precision used (which is the default) the parameters and
 standard deviations differ at 10th or 11th decimal place.
-All the results shown below are obtained with (only) double precision.
+All the results shown below are obtained with Fityk 1.0.0 compiled
+with (only) double precision.
 
 ================  ================      ==================
      \            Parameter             Standard Deviation
@@ -363,7 +364,94 @@ b5  fityk/double   2.2122699662E-02      8.9471996569E-04
 ================  =================      ==================
 
 
-TO BE CONTINUED... (16 more datasets to go)
+Lanczos1_
+---------
+
+::
+
+   define Lanczos1(b1, b2, b3, b4, b5, b6) = b1*exp(-b2*x) + b3*exp(-b4*x) + b5*exp(-b6*x)
+   F = Lanczos1(~1.2, ~0.3, ~5.6, ~5.5, ~6.5, ~7.6)
+
+================  =================      ==================
+     \             Parameter             Standard Deviation
+b1  certified      9.5100000027E-02      5.3347304234E-11
+b1  fityk/double   9.5100000027E-02      5.3291941815E-11
+b2  certified      1.0000000001E+00      2.7473038179E-10
+b2  fityk/double   1.0000000001E+00      2.7444527387E-10
+b3  certified      8.6070000013E-01      1.3576062225E-10
+b3  fityk/double   8.6070000013E-01      1.3561973349E-10
+b4  certified      3.0000000002E+00      3.3308253069E-10
+b4  fityk/double   3.0000000002E+00      3.3273686649E-10
+b5  certified      1.5575999998E+00      1.8815731448E-10
+b5  fityk/double   1.5575999998E+00      1.8796204982E-10
+b6  certified      5.0000000001E+00      1.1057500538E-10
+b6  fityk/double   5.0000000001E+00      1.1046025358E-10
+================  =================      ==================
+
+
+Lanczos2_
+---------
+
+::
+
+   define Lanczos2(b1, b2, b3, b4, b5, b6) = b1*exp(-b2*x) + b3*exp(-b4*x) + b5*exp(-b6*x)
+   F = Lanczos2(~1.2, ~0.3, ~5.6, ~5.5, ~6.5, ~7.6)
+
+================  =================      ==================
+     \             Parameter             Standard Deviation
+b1  certified      9.6251029939E-02      6.6770575477E-04
+b1  fityk/double   9.6251029939E-02      6.6770575433E-04
+b2  certified      1.0057332849E+00      3.3989646176E-03
+b2  fityk/double   1.0057332849E+00      3.3989646154E-03
+b3  certified      8.6424689056E-01      1.7185846685E-03
+b3  fityk/double   8.6424689056E-01      1.7185846674E-03
+b4  certified      3.0078283915E+00      4.1707005856E-03
+b4  fityk/double   3.0078283915E+00      4.1707005829E-03
+b5  certified      1.5529016879E+00      2.3744381417E-03
+b5  fityk/double   1.5529016879E+00      2.3744381401E-03
+b6  certified      5.0028798100E+00      1.3958787284E-03
+b6  fityk/double   5.0028798100E+00      1.3958787275E-03
+================  =================      ==================
+
+
+Gauss3_
+-------
+
+::
+
+   define Gauss3(b1, b2, b3, b4, b5, b6, b7, b8) = b1*exp(-b2*x) + b3*exp(-(x-b4)^2 / b5^2) + b6*exp(-(x-b7)^2 / b8^2)
+   F = Gauss3(~97.0, ~0.009, ~100.0, ~65.0, ~20.0, ~70.0, ~178.0, ~16.5)
+
+
+================  ================      ==================
+     \            Parameter             Standard Deviation
+b1  certified     9.8940368970E+01      5.3005192833E-01
+b1  fityk/double  9.8940368970E+01      5.3005192832E-01
+
+b2  certified     1.0945879335E-02      1.2554058911E-04
+b2  fityk/double  1.0945879335E-02      1.2554058910E-04
+
+b3  certified     1.0069553078E+02      8.1256587317E-01
+b3  fityk/double  1.0069553078E+02      8.1256587330E-01
+
+b4  certified     1.1163619459E+02      3.5317859757E-01
+b4  fityk/double  1.1163619459E+02      3.5317859756E-01
+
+b5  certified     2.3300500029E+01      3.6584783023E-01
+b5  fityk/double  2.3300500027E+01      3.6584783020E-01
+
+b6  certified     7.3705031418E+01      1.2091239082E+00
+b6  fityk/double  7.3705031424E+01      1.2091239080E+00
+
+b7  certified     1.4776164251E+02      4.0488183351E-01
+b7  fityk/double  1.4776164250E+02      4.0488183353E-01
+
+b8  certified     1.9668221230E+01      3.7806634336E-01
+b8  fityk/double  1.9668221231E+01      3.7806634338E-01
+================  ================      ==================
+
+
+TO BE CONTINUED... (12 more datasets to go)
 
 .. _Misra1a: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Misra1a.dat
 .. _Chwirut2: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Chwirut2.dat
@@ -376,4 +464,7 @@ TO BE CONTINUED... (16 more datasets to go)
 .. _Kirby2: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Kirby2.dat
 .. _Hahn1: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Hahn1.dat
 .. _MGH17: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/MGH17.dat
+.. _Lanczos1: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Lanczos1.dat
+.. _Lanczos2: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Lanczos2.dat
+.. _Gauss3: http://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/Gauss3.dat
 
