@@ -24,6 +24,7 @@ Here is a place where you can describe (in simple words) problems you are solvin
 * [[XRD, nanopowders and the shape of peaks|PielaszekSphere]]
 * [[Southern Oscillation]] - fitting trigonometrical functions
 * [[nonlinear regression results certified by NIST|NIST-certified-data]]
+* [[IT capacity planning|CapacityPlanning]]
 
 
 scripts
