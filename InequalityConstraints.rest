@@ -1,3 +1,6 @@
+Inequality Constraints
+######################
+
 The quotation below is from:
 Peter Gans, *Data Fitting in the Chemical Sciences by the Method of Least Squares*, John Wiley & Sons, 1992, chapter 5.2.2.
 
