@@ -11,7 +11,7 @@ Download a backup of SourceForge list:
 <http://sourceforge.net/apps/trac/sourceforge/wiki/Backup%20your%20data>
  
 There is no import facility in Google Groups. Recently (in 2009) all wxWidgets lists were moved to Google Groups, so I asked Robin Dunn,
-who managed the transition, for the script he used. He sent me [[this script|http://sourceforge.net/apps/trac/fityk/attachment/wiki/MigrationToGoogleGroups/mbox_send.py]] and wrote:
+who managed the transition, for the script he used. He sent me [[this script|https://gist.github.com/1176398]] and wrote:
 
 > Here it is.  It essentially remails every message in an mbox file to the google group's address using all the original headers, etc.  To use it you need to temporarily change the group's settings, turning on the "This group is hosted on another mailing list host" option.  You then tell this script to mail the messages to the "Subscribe the following address..." address shown in the advanced options page.
 
