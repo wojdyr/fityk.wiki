@@ -9,8 +9,9 @@ GitHub has an issue tracker, but so far the main "issue tracker" is the TODO_ fi
 docs
 ====
 
-* External:  the manual for `the last release <http://fityk.nieto.pl/fityk-manual.html>`_
-  and the manual prepared for `the next version <http://fityk.nieto.pl/latest/fityk-manual.html>`_
+* `manual <http://fityk.nieto.pl/fityk-manual.html>`_
+* latest, in-development version of this manual
+  `built and hosted by Read The Docs <http://readthedocs.org/projects/fityk/>`_
 * [[Tutorial - Basic GUI usage|TutorialBasics]]
 
 use cases
