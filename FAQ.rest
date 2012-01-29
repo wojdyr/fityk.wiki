@@ -1,0 +1,11 @@
+**Why I get different results from Fityk and Excel?**
+
+Fityk is using *weighted least squares* and the the default weights of points are not equal.
+To get the same results as in Excel or gnuplot, set all weight to 1: ``S=1``.
+To make not-weighted fitting default, add ``default_sigma=one`` to the ``init`` file.
+(Originally, the program was written to analyse powder diffraction data. In this field people expect to have weights dependent on *y* values).
+
+**How can i constrain a particular fitting parameter to always stay positive?**
+
+See `<InequalityConstraints>`_.
+
