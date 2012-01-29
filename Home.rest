@@ -12,6 +12,7 @@ docs
 * `manual <http://fityk.nieto.pl/fityk-manual.html>`_
 * latest, in-development version of this manual
   `built and hosted by Read The Docs <http://readthedocs.org/projects/fityk/>`_
+* [[FAQ]]
 * [[Tutorial - Basic GUI usage|TutorialBasics]]
 
 use cases
