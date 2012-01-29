@@ -4,10 +4,10 @@ Syntax Changes in 0.9.5
 In version 0.9.5 the old parser based on Boost::Spirit is replaced
 with a new hand-crafted parser. Large part of the libfityk library
 has been rewritten.
-
 The GUI should work like in previous versions.
+
 Users who maintain fityk scripts may use
-this converter (written in Python): https://gist.github.com/794253
+this **converter** (written in Python): https://gist.github.com/794253
 to update the scripts.
 After using the converter scripts may require manual tweaking.
 
