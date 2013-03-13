@@ -12,6 +12,13 @@ Publications which mention *fityk*
 
 This list is not complete. You are welcome to add here any publications that mention *fityk*.
 
+2012
+====
+* T. Perl,
+  *Cross-Platform Tracking of a 6DoF Motion Controller*,
+  Master's Thesis, Faculty of Informatics, Vienna University of Technology (2012)
+
+
 2010
 ====
 
