@@ -5,12 +5,16 @@ Marcin Wojdyr,
 `Journal of Applied Crystallography, 2010, Volume 43, pages 1126-1128 <http://dx.doi.org/10.1107/S0021889810030499>`_.
 `(reprint) <http://www.unipress.waw.pl/fityk/fityk-JAC-10-reprint.pdf>`_
 
-Since the citing papers can be found using `citation indices <http://en.wikipedia.org/wiki/Citation_index>`_, the list below will not be updated.
+**The list below is not maintained since 2010.
+You may use your favourite citation index instead, for example here is a link to fityk citations in Google scholar:**
 
-Publications which mention *fityk*
-##################################
+`go to more recent citation list <http://scholar.google.com/scholar?cites=1686729773533771289>`_
+##################################################################################################
 
-This list is not complete. You are welcome to add here any publications that mention *fityk*.
+--------------------
+
+Publications which mention *fityk*.
+Although this list is not maintained since 2010, feel free to add your paper.
 
 2012
 ====
