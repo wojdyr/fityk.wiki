@@ -3,7 +3,7 @@ The following paper can be cited when referring to Fityk:
 Marcin Wojdyr,
 *Fityk: a general-purpose peak fitting program*,
 `Journal of Applied Crystallography, 2010, Volume 43, pages 1126-1128 <http://dx.doi.org/10.1107/S0021889810030499>`_.
-`(reprint) <http://www.unipress.waw.pl/fityk/fityk-JAC-10-reprint.pdf>`_
+`(reprint) <http://wojdyr.github.io/fityk-JAC-10-reprint.pdf>`_
 
 **The list below is not maintained since 2010.
 You may use your favourite citation index instead, for example here is a link to fityk citations in Google scholar:**
