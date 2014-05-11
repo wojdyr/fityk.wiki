@@ -13,3 +13,8 @@ Fityk architecture
   such a library could be useful also for other programs.
 * I'm considering either using one of the existing codes/libraries for non-linear fitting (see the README file), or separating the fitting code from libfityk. 
 
+---
+
+A view with libfityk internals more exposed (may not be useful until properly described)
+
+[[/img/fityk-internals.png]]
