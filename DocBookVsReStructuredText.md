@@ -4,7 +4,7 @@ AFAIR in that time the major alternatives were LaTeX, GNU Texinfo and HTML. I ma
 DocBook was a pain to write, read and process (especially math and figures).
 In 2009 I considered a few lightweight alternatives:
 
-* In the zoo of wiki and forum markups, *Markdown* is an elegent
+* In the zoo of wiki and forum markups, *Markdown* is an elegant
     and popular one, but rather limited and not extensible.
 * There is an effort to create an universal, unified markup language
     ''to be used across different wikis'' called *Creole*.
