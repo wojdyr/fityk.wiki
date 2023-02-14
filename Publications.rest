@@ -1,4 +1,4 @@
-The following paper can be cited when referring to Fityk:
+The following paper can be cited when referring to Fityk: 
 
 Marcin Wojdyr,
 *Fityk: a general-purpose peak fitting program*,
