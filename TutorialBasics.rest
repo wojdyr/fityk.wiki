@@ -38,6 +38,8 @@ Either type in the input line::
 
 or use the data editor.
 
+Note: in more recent editions (ex, 1.3.1), the Data editor shown below has been split in 2 different tools: Table (in menu/Data) and Data transformation (in menu/Data/Edit Transformations... or toolbar icon for it). 
+
 [[/img/data_editor.png]]
 
 You can define such a transformation once, add it to the ``Transformations`` menu and use it with a single mouse click.
