@@ -50,6 +50,7 @@ Lesson 4
 ========
 
 There are two kinds of data transformations, which have special support in the Fityk GUI. The first is activation and deactivation of points. 
+Drag with the left/right mouse button to activate/deactivate, respectively.
 
 [[/img/range_mode.png]]
 
